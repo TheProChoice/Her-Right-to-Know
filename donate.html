@@ -131,6 +131,419 @@ By donating directly to these organisations, your contribution supports the impo
         <p>Period product donations and funds for menstrual equity reduce the number of people forced to choose between hygiene and other essentials. Support for domestic violence services helps people reach safety and recover. Research and education organisations improve long-term health outcomes and reduce stigma.</p>
         <p>This platform’s role is educational and connective — we do not process payments. Thank you for supporting the organisations that deliver care and change.</p>
       </div>
+
+<style>
+  .hrk-donation {
+    background: #F5E4E9;
+    border: 1px solid #E8CED3;
+    border-radius: 24px;
+    padding: 45px 35px;
+    max-width: 800px;
+    margin: 40px auto;
+    text-align: center;
+    color: #493D4D;
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  .hrk-donation-icon {
+    width: 75px;
+    height: 75px;
+    background: #FFFCF8;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+  }
+
+  .hrk-donation-icon svg {
+    width: 36px;
+    height: 36px;
+    stroke: #705579;
+    fill: none;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .hrk-donation-label {
+    color: #705579;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+
+  .hrk-donation h2 {
+    font-family: 'Lora', serif;
+    font-size: 2rem;
+    color: #493D4D;
+    margin: 15px 0;
+  }
+
+  .hrk-donation-description {
+    color: #665566;
+    line-height: 1.8;
+    max-width: 600px;
+    margin: 0 auto 30px;
+  }
+
+  .hrk-donation-divider {
+    height: 1px;
+    background: #E8CED3;
+    margin: 25px 0;
+  }
+
+  .hrk-amount-heading {
+    text-align: left;
+    font-weight: 600;
+    margin-bottom: 15px;
+  }
+
+  .hrk-donation-amounts {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+
+  .hrk-amount {
+    background: #FFFCF8;
+    border: 1px solid #E8CED3;
+    border-radius: 12px;
+    padding: 20px 10px;
+    color: #493D4D;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 1.2rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  .hrk-amount:hover {
+    background: #E5DDF3;
+    border-color: #9B829F;
+  }
+
+  .hrk-amount.selected {
+    background: #705579;
+    color: white;
+    border-color: #705579;
+  }
+
+  .hrk-custom-amount {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 16px;
+    margin-bottom: 20px;
+    border: 1px solid #DCD0EB;
+    border-radius: 12px;
+    background: #FFFCF8;
+    color: #493D4D;
+    font-size: 1rem;
+  }
+
+  .hrk-custom-amount[hidden] {
+    display: none;
+  }
+
+  .hrk-donate-button {
+    width: 100%;
+    padding: 18px;
+    background: #705579;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 12px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+  }
+
+  .hrk-donate-button:hover {
+    background: #493D4D;
+  }
+
+  .hrk-donate-button:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+  }
+
+  .hrk-payment-note {
+    color: #705579;
+    font-size: 0.8rem;
+    margin-top: 15px;
+  }
+
+  .hrk-payment-note svg {
+    width: 14px;
+    height: 14px;
+    vertical-align: middle;
+    margin-right: 5px;
+  }
+
+  .hrk-donation-footer {
+    color: #665566;
+    font-size: 0.85rem;
+    margin-top: 20px;
+    line-height: 1.7;
+  }
+
+  .hrk-donation-status {
+    color: #705579;
+    font-size: 0.9rem;
+    margin-top: 12px;
+  }
+
+  .hrk-donation button:focus-visible,
+  .hrk-donation input:focus-visible {
+    outline: 3px solid #9B829F;
+    outline-offset: 3px;
+  }
+
+  @media (max-width: 600px) {
+    .hrk-donation {
+      padding: 30px 20px;
+    }
+
+    .hrk-donation h2 {
+      font-size: 1.6rem;
+    }
+
+    .hrk-donation-amounts {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+</style>
+
+<section class="hrk-donation" id="donation-drive">
+
+  <div class="hrk-donation-icon">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/>
+      <path d="M3 12h5l2-4 3 8 2-4h6"/>
+    </svg>
+  </div>
+
+  <span class="hrk-donation-label">
+    Make a difference
+  </span>
+
+  <h2>Help us make a difference.</h2>
+
+  <p class="hrk-donation-description">
+    Your donations will help fund the purchase and
+    distribution of essential menstrual products,
+    including pads and tampons, for individuals
+    experiencing period poverty and financial hardship.
+    Through this initiative, Her Right to Know aims
+    to improve menstrual equity and ensure that
+    everyone can manage their period safely,
+    comfortably and with dignity.
+  </p>
+
+  <div class="hrk-donation-divider"></div>
+
+  <p class="hrk-amount-heading">
+    Choose your donation amount (AUD)
+  </p>
+
+  <div class="hrk-donation-amounts">
+
+    <button type="button" class="hrk-amount"
+            data-amount="5" aria-pressed="true">
+      $5
+    </button>
+
+    <button type="button" class="hrk-amount"
+            data-amount="10" aria-pressed="true">
+      $10
+    </button>
+
+    <button type="button" class="hrk-amount selected"
+            data-amount="20" aria-pressed="true">
+      $20
+    </button>
+
+    <button type="button" class="hrk-amount"
+            data-amount="50" aria-pressed="true">
+      $50
+    </button>
+
+    <button type="button" class="hrk-amount"
+            data-amount="100" aria-pressed="true">
+      $100
+    </button>
+
+    <button type="button" class="hrk-amount"
+            data-amount="other" aria-pressed="true">
+      Other
+    </button>
+
+  </div>
+
+  <input
+    type="number"
+    id="hrk-custom-amount"
+    class="hrk-custom-amount"
+    placeholder="Enter your donation amount ($)"
+    aria-label="Custom donation amount in Australian dollars"
+    min="1"
+    step="0.01"
+    hidden
+  >
+
+  <button
+    type="button"
+    class="hrk-donate-button"
+    id="hrk-donate-button"
+    disabled
+  >
+    Donations coming soon
+  </button>
+
+  <p class="hrk-donation-status"
+     id="hrk-donation-status"
+     aria-live="polite">
+    We are currently preparing our donation drive.
+    Direct donations are not yet available.
+  </p>
+
+  <p class="hrk-payment-note">
+    <svg viewBox="0 0 24 24"
+         fill="none"
+         stroke="currentColor"
+         stroke-width="2"
+         aria-hidden="true">
+      <rect x="3" y="11" width="18" height="11" rx="2"/>
+      <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+    </svg>
+
+    Secure external payment processing once launched
+  </p>
+
+  <p class="hrk-donation-footer">
+    Together, we can improve access to essential
+    menstrual products and promote menstrual equity.
+  </p>
+
+</section>
+
+<script>
+(function () {
+
+  const section = document.getElementById("donation-drive");
+
+  if (!section) return;
+
+  const buttons = section.querySelectorAll(".hrk-amount");
+
+  const customInput = document.getElementById(
+    "hrk-custom-amount"
+  );
+
+  const donateButton = document.getElementById(
+    "hrk-donate-button"
+  );
+
+  const status = document.getElementById(
+    "hrk-donation-status"
+  );
+
+  let selectedAmount = "20";
+
+  // Keep false until your fundraising arrangements
+  // and approved payment links are ready.
+
+  const donationsEnabled = true;
+
+  // Add your approved fundraising payment links here.
+
+  const paymentLinks = {
+    "5": "https://buy.stripe.com/test_eVqdR91rk46080J1XBcV201",
+    "10": "https://buy.stripe.com/test_5kQ4gzda2dGAdl39q3cV202",
+    "20": "https://buy.stripe.com/test_28E3cv4DwgSMbcV0TxcV203",
+    "50": "https://buy.stripe.com/test_00w3cv6LEcCw1Cl6dRcV204",
+    "100": "https://buy.stripe.com/test_eVq14n2vo6e8bcVgSvcV205",
+    "other": "https://buy.stripe.com/test_6oU7sL8TM0TO3Kt0TxcV206"
+  };
+
+  function updateButton() {
+
+    const amount = selectedAmount === "other"
+      ? Number(customInput.value)
+      : Number(selectedAmount);
+
+    if (!donationsEnabled) {
+
+      donateButton.textContent = "Donations coming soon";
+      donateButton.disabled = false;
+      return;
+
+    }
+
+    const validAmount =
+      Number.isFinite(amount) && amount >= 1;
+
+    donateButton.disabled =
+      !validAmount || !paymentLinks[selectedAmount];
+
+    donateButton.textContent = validAmount
+      ? "Donate $" + amount.toFixed(2)
+      : "Enter donation amount";
+
+    status.textContent = "";
+
+  }
+
+  buttons.forEach(function (button) {
+
+    button.addEventListener("click", function () {
+
+      buttons.forEach(function (item) {
+
+        item.classList.remove("selected");
+        item.setAttribute("aria-pressed", "false");
+
+      });
+
+      button.classList.add("selected");
+      button.setAttribute("aria-pressed", "true");
+
+      selectedAmount = button.dataset.amount;
+
+      customInput.hidden = selectedAmount !== "other";
+
+      if (selectedAmount === "other") {
+        customInput.focus();
+      }
+
+      updateButton();
+
+    });
+
+  });
+
+  customInput.addEventListener("input", updateButton);
+
+  donateButton.addEventListener("click", function () {
+
+    if (!donationsEnabled || donateButton.disabled) return;
+
+    const paymentLink = paymentLinks[selectedAmount];
+
+    if (paymentLink) {
+      window.location.href = paymentLink;
+    }
+
+  });
+
+  updateButton();
+
+})();
+</script>
+
     </section>
   </main>
 
