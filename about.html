@@ -1,0 +1,2310 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>About Us | Her Right to Know</title>
+
+  <meta name="description"
+        content="Discover the story, founder, mission and vision behind Her Right to Know Australia.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+
+
+  <!-- ABOUT PAGE STYLING -->
+
+  <style>
+
+    .vfc-about {
+      --vfc-plum: #493D4D;
+      --vfc-mauve: #9B829F;
+      --vfc-lavender: #E5DDF3;
+      --vfc-peach: #F5D5C3;
+      --vfc-pink: #E8CED3;
+      --vfc-sage: #DCE8D8;
+      --vfc-cream: #FFFCF8;
+      --vfc-text: #665C66;
+      --vfc-surface: #FFFFFF;
+
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 30px 24px 70px;
+      font-family: "DM Sans", sans-serif;
+      color: var(--text, var(--vfc-plum));
+    }
+
+    .vfc-about * {
+      box-sizing: border-box;
+    }
+
+    .vfc-about h1,
+    .vfc-about h2,
+    .vfc-about h3 {
+      font-family: "Lora", Georgia, serif;
+      line-height: 1.3;
+    }
+
+    .vfc-about h2 {
+      font-size: clamp(1.8rem, 4vw, 2.7rem);
+      margin: 12px 0 24px;
+    }
+
+    .vfc-about p {
+      font-size: 1rem;
+      line-height: 1.85;
+      margin-bottom: 18px;
+    }
+
+    .vfc-about section {
+      scroll-margin-top: 110px;
+    }
+
+    .vfc-section {
+      margin: 80px 0;
+    }
+
+    .vfc-section-heading {
+      text-align: center;
+      max-width: 750px;
+      margin: 0 auto 40px;
+    }
+
+    .vfc-eyebrow {
+      display: inline-block;
+      font-family: "DM Sans", sans-serif;
+      font-size: 0.73rem;
+      font-weight: 700;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--text-muted, #705579);
+    }
+
+    .vfc-statement {
+      font-family: "Lora", Georgia, serif;
+      font-size: clamp(1.4rem, 3vw, 2rem) !important;
+      font-style: italic;
+      line-height: 1.6 !important;
+      color: var(--text, #806788);
+    }
+
+
+    /* HERO SECTION */
+
+    .vfc-hero {
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      background: linear-gradient(
+        135deg,
+        #E5DDF3 0%,
+        #F5E8EE 55%,
+        #F5D5C3 100%
+      );
+      border-radius: 28px;
+      padding: 90px 45px;
+      text-align: center;
+      color: #493D4D;
+    }
+
+    .vfc-hero::before,
+    .vfc-hero::after {
+      content: "";
+      position: absolute;
+      border: 1px solid rgba(128, 103, 136, 0.16);
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: -1;
+    }
+
+    .vfc-hero::before {
+      width: 420px;
+      height: 420px;
+      top: -230px;
+      right: -100px;
+    }
+
+    .vfc-hero::after {
+      width: 320px;
+      height: 320px;
+      bottom: -210px;
+      left: -70px;
+    }
+
+    .vfc-hero h1 {
+      font-size: clamp(2.6rem, 6vw, 4.7rem);
+      letter-spacing: -2px;
+      margin: 25px 0;
+      line-height: 1.15;
+      color: #493D4D;
+    }
+
+    .vfc-hero h1 span {
+      color: #806788;
+    }
+
+    .vfc-hero p {
+      max-width: 720px;
+      margin: 20px auto;
+      color: #665C66;
+    }
+
+    .vfc-hero .vfc-eyebrow {
+      color: #705579;
+    }
+
+    .vfc-hero-subtitle {
+      font-size: 1.25rem !important;
+      font-weight: 500;
+    }
+
+
+    /* BUTTONS */
+
+    .vfc-buttons {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 30px;
+    }
+
+    .vfc-button {
+      display: inline-block;
+      padding: 14px 25px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.92rem;
+      transition: transform 0.2s ease,
+                  background-color 0.2s ease;
+    }
+
+    .vfc-button:hover {
+      transform: translateY(-3px);
+    }
+
+    .vfc-button:focus-visible {
+      outline: 3px solid #9B829F;
+      outline-offset: 4px;
+    }
+
+    .vfc-button-primary {
+      background: #493D4D;
+      color: #FFFFFF !important;
+    }
+
+    .vfc-button-secondary {
+      border: 1px solid #493D4D;
+      color: #493D4D !important;
+      background: transparent;
+    }
+
+    .vfc-button-light {
+      background: #E5DDF3;
+      color: #493D4D !important;
+    }
+
+    .vfc-button-outline {
+      border: 1px solid #E5DDF3;
+      color: #FFFFFF !important;
+    }
+
+
+    /* OUR STORY */
+
+    .vfc-story {
+      max-width: 880px;
+      margin: 80px auto;
+    }
+
+    .vfc-story p {
+      font-size: 1.05rem;
+    }
+
+    .vfc-story-highlight {
+      border-left: 4px solid #9B829F;
+      padding-left: 24px;
+      margin: 30px 0;
+    }
+
+
+    /* FOUR PILLARS */
+
+    .vfc-pillars {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .vfc-pillar {
+      padding: 30px 22px;
+      border-radius: 22px;
+      text-align: center;
+      color: #493D4D;
+      transition: transform 0.25s ease;
+    }
+
+    .vfc-pillar:hover {
+      transform: translateY(-5px);
+    }
+
+    .vfc-lavender {
+      background: #E5DDF3;
+    }
+
+    .vfc-peach {
+      background: #F5D5C3;
+    }
+
+    .vfc-pink {
+      background: #E8CED3;
+    }
+
+    .vfc-sage {
+      background: #DCE8D8;
+    }
+
+    .vfc-pillar-icon {
+      width: 76px;
+      height: 76px;
+      margin: 0 auto 20px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.55);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .vfc-pillar-icon svg {
+      width: 38px;
+      height: 38px;
+      stroke: #493D4D;
+      stroke-width: 1.5;
+      fill: none;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .vfc-pillar h3 {
+      font-size: 1.6rem;
+      color: #493D4D;
+      margin: 10px 0;
+    }
+
+    .vfc-pillar-tagline {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 600;
+      margin-bottom: 15px;
+    }
+
+    .vfc-pillar p {
+      font-size: 0.92rem;
+      color: #665C66;
+      margin-bottom: 0;
+    }
+
+
+    /* FOUNDER SECTION */
+
+    .vfc-founder {
+      background: #F5EFF8;
+      color: #493D4D;
+      border-radius: 30px;
+      padding: 60px 45px;
+      margin: 80px 0;
+    }
+
+    .vfc-founder h2,
+    .vfc-founder h3 {
+      color: #493D4D;
+    }
+
+    .vfc-founder p {
+      color: #665C66;
+    }
+
+    .vfc-founder .vfc-eyebrow {
+      color: #705579;
+    }
+
+    .vfc-founder-grid {
+      display: grid;
+      grid-template-columns: 0.8fr 1.2fr;
+      gap: 45px;
+      align-items: start;
+    }
+
+    .vfc-founder-portrait {
+      overflow: hidden;
+      border-radius: 22px;
+      background: #E5DDF3;
+    }
+
+    .vfc-founder-portrait img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .vfc-portrait-placeholder {
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 15px;
+      color: #806788;
+    }
+
+    .vfc-portrait-placeholder svg {
+      width: 85px;
+      height: 85px;
+      fill: none;
+      stroke: #9B829F;
+      stroke-width: 1.2;
+    }
+
+    .vfc-portrait-placeholder span {
+      font-size: 0.85rem;
+    }
+
+    .vfc-founder-caption {
+      padding: 24px;
+      background: #DCD0EB;
+      text-align: center;
+    }
+
+    .vfc-founder-caption h3 {
+      font-size: 1.4rem;
+      margin: 0 0 8px;
+    }
+
+    .vfc-founder-caption span {
+      color: #665C66;
+      font-size: 0.9rem;
+    }
+
+    .vfc-founder-bio h2 {
+      margin: 10px 0;
+      font-size: clamp(1.9rem, 4vw, 2.7rem);
+    }
+
+    .vfc-founder-role {
+      font-weight: 600;
+      color: #806788 !important;
+      margin-bottom: 25px !important;
+    }
+
+    .vfc-founder-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin-top: 25px;
+    }
+
+    .vfc-founder-tags span {
+      background: #E5DDF3;
+      color: #493D4D;
+      padding: 8px 14px;
+      border-radius: 30px;
+      font-size: 0.78rem;
+      font-weight: 500;
+    }
+
+
+    /* PERSONAL FOUNDER MESSAGE */
+
+    .vfc-founder-message {
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      background: #FFFCF8;
+      border: 1px solid #E5DDF3;
+      border-radius: 24px;
+      padding: 45px;
+      margin-top: 45px;
+    }
+
+    .vfc-quote-mark {
+      position: absolute;
+      top: -25px;
+      right: 25px;
+      font-family: Georgia, serif;
+      font-size: 200px;
+      line-height: 1;
+      color: #E5DDF3;
+      pointer-events: none;
+      z-index: -1;
+    }
+
+    .vfc-founder-message h3 {
+      font-size: 2rem;
+      margin: 15px 0 25px;
+    }
+
+    .vfc-founder-message blockquote {
+      border: none;
+      padding: 0;
+      margin: 0;
+      background: transparent;
+    }
+
+    .vfc-founder-message blockquote p {
+      font-family: "Lora", Georgia, serif;
+      font-size: 1.1rem;
+      font-style: italic;
+      line-height: 1.9;
+    }
+
+    .vfc-founder-signature {
+      border-top: 1px solid #E5DDF3;
+      margin-top: 30px;
+      padding-top: 25px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .vfc-signature-name {
+      font-family: "Lora", Georgia, serif;
+      font-style: italic;
+      font-size: 1.8rem;
+      color: #806788;
+    }
+
+    .vfc-founder-signature span:last-child {
+      color: #665C66;
+      font-size: 0.85rem;
+    }
+
+
+    /* MISSION AND VISION */
+
+    .vfc-mission-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 25px;
+    }
+
+    .vfc-mission-card {
+      padding: 40px;
+      border-radius: 24px;
+      color: #493D4D;
+    }
+
+    .vfc-mission-card h2,
+    .vfc-mission-card h3 {
+      color: #493D4D;
+    }
+
+    .vfc-mission-card .vfc-eyebrow {
+      color: #705579;
+    }
+
+    .vfc-mission-card h3 {
+      font-size: 1.35rem;
+      font-weight: 500;
+      margin-bottom: 25px;
+    }
+
+    .vfc-mission-card p {
+      color: #665C66;
+    }
+
+
+    /* FUTURE SECTION */
+
+    .vfc-future {
+      background: #493D4D;
+      color: #FFFFFF;
+      border-radius: 28px;
+      padding: 55px 40px;
+      margin: 80px 0;
+      text-align: center;
+    }
+
+    .vfc-future h2 {
+      color: #FFFFFF;
+    }
+
+    .vfc-future .vfc-eyebrow {
+      color: #E5DDF3;
+    }
+
+    .vfc-future-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 35px;
+    }
+
+    .vfc-future-item {
+      padding: 25px;
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 18px;
+      text-align: left;
+    }
+
+    .vfc-future-item span {
+      display: block;
+      font-family: "Lora", Georgia, serif;
+      font-size: 2.2rem;
+      color: #E5DDF3;
+      margin-bottom: 12px;
+    }
+
+    .vfc-future-item p {
+      color: #FFFFFF;
+      margin: 0;
+    }
+
+
+    /* VALUES */
+
+    .vfc-values {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .vfc-value {
+      display: flex;
+      align-items: flex-start;
+      gap: 25px;
+      padding: 28px 0;
+      border-bottom: 1px solid #DCD0EB;
+    }
+
+    .vfc-value:last-child {
+      border-bottom: none;
+    }
+
+    .vfc-value-number {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      width: 55px;
+      height: 55px;
+      border-radius: 50%;
+      background: #E5DDF3;
+      color: #705579;
+      font-weight: 600;
+    }
+
+    .vfc-value h3 {
+      font-size: 1.35rem;
+      margin: 0 0 10px;
+    }
+
+    .vfc-value p {
+      margin: 0;
+    }
+
+
+    /* CHARITABLE INITIATIVES */
+
+    .vfc-impact {
+      background: #F5E4E9;
+      color: #493D4D;
+      border-radius: 28px;
+      padding: 55px 45px;
+      text-align: center;
+      margin: 80px 0;
+    }
+
+    .vfc-impact h2,
+    .vfc-impact h3 {
+      color: #493D4D;
+    }
+
+    .vfc-impact .vfc-eyebrow {
+      color: #705579;
+    }
+
+    .vfc-impact > p {
+      max-width: 850px;
+      margin-left: auto;
+      margin-right: auto;
+      color: #665C66;
+    }
+
+    .vfc-impact .vfc-statement {
+      color: #806788;
+    }
+
+    .vfc-impact-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+      margin: 35px 0;
+    }
+
+    .vfc-impact-grid article {
+      background: rgba(255, 255, 255, 0.7);
+      padding: 25px;
+      border-radius: 18px;
+      text-align: left;
+    }
+
+    .vfc-impact-grid h3 {
+      margin-top: 0;
+      font-size: 1.3rem;
+    }
+
+    .vfc-impact-grid p {
+      color: #665C66;
+      margin-bottom: 0;
+    }
+
+
+    /* EDITORIAL STANDARDS */
+
+    .vfc-editorial-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+      margin: 30px 0;
+    }
+
+    .vfc-editorial-grid article {
+      background: var(--bg-card, transparent);
+      border: 1px solid #DCD0EB;
+      border-top: 4px solid #9B829F;
+      border-radius: 15px;
+      padding: 25px;
+    }
+
+    .vfc-editorial-grid h3 {
+      margin-top: 0;
+      font-size: 1.3rem;
+    }
+
+    .vfc-editorial-grid p {
+      margin-bottom: 0;
+    }
+
+
+    /* CALL TO ACTION */
+
+    .vfc-cta {
+      background: #493D4D;
+      color: #FFFFFF;
+      border-radius: 28px;
+      padding: 65px 40px;
+      text-align: center;
+      margin: 80px 0;
+    }
+
+    .vfc-cta h2 {
+      color: #FFFFFF;
+      font-size: clamp(2rem, 5vw, 3.4rem);
+    }
+
+    .vfc-cta p {
+      color: #F3EFF8;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .vfc-cta .vfc-eyebrow {
+      color: #E5DDF3;
+    }
+
+
+    /* EXPANDABLE POLICIES */
+
+    .vfc-policies {
+      max-width: 900px;
+      margin: 70px auto 0;
+    }
+
+    .vfc-policies h2 {
+      text-align: center;
+      font-size: 1.8rem;
+    }
+
+    .vfc-policies details {
+      border: 1px solid #DCD0EB;
+      border-radius: 12px;
+      margin-bottom: 12px;
+      overflow: hidden;
+      background: var(--bg-card, transparent);
+      scroll-margin-top: 110px;
+    }
+
+    .vfc-policies summary {
+      cursor: pointer;
+      padding: 20px;
+      font-weight: 600;
+    }
+
+    .vfc-policies summary:focus-visible {
+      outline: 2px solid #9B829F;
+      outline-offset: -3px;
+    }
+
+    .vfc-policies details[open] summary {
+      border-bottom: 1px solid #DCD0EB;
+    }
+
+    .vfc-policy-content {
+      padding: 20px 24px;
+    }
+
+    .vfc-policy-content p:last-child {
+      margin-bottom: 0;
+    }
+
+    .vfc-policy-content a {
+      text-decoration: underline;
+    }
+
+
+    /* TABLET */
+
+    @media (max-width: 1000px) {
+
+      .vfc-pillars {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .vfc-founder-grid {
+        gap: 30px;
+      }
+
+      .vfc-future-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+    }
+
+
+    /* MOBILE */
+
+    @media (max-width: 700px) {
+
+      .vfc-about {
+        padding: 15px 16px 40px;
+      }
+
+      .vfc-hero {
+        padding: 55px 24px;
+        border-radius: 22px;
+      }
+
+      .vfc-hero h1 {
+        letter-spacing: -1px;
+      }
+
+      .vfc-section,
+      .vfc-story {
+        margin: 50px 0;
+      }
+
+      .vfc-founder,
+      .vfc-future,
+      .vfc-impact,
+      .vfc-cta {
+        padding: 35px 24px;
+        margin: 50px 0;
+        border-radius: 22px;
+      }
+
+      .vfc-founder-grid,
+      .vfc-mission-grid,
+      .vfc-impact-grid,
+      .vfc-editorial-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .vfc-founder-portrait {
+        width: 100%;
+        max-width: 350px;
+        margin: 0 auto;
+      }
+
+      .vfc-founder-message {
+        padding: 30px 24px;
+      }
+
+      .vfc-mission-card {
+        padding: 28px;
+      }
+
+      .vfc-value {
+        gap: 15px;
+      }
+
+      .vfc-value-number {
+        width: 42px;
+        height: 42px;
+      }
+
+    }
+
+    @media (max-width: 450px) {
+
+      .vfc-pillars,
+      .vfc-future-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .vfc-buttons {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .vfc-button {
+        text-align: center;
+      }
+
+    }
+
+
+    /* ACCESSIBILITY */
+
+    @media (prefers-reduced-motion: reduce) {
+
+      .vfc-about *,
+      .vfc-about *::before,
+      .vfc-about *::after {
+        transition: none !important;
+        animation: none !important;
+        scroll-behavior: auto !important;
+      }
+
+      .vfc-pillar:hover,
+      .vfc-button:hover {
+        transform: none;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+
+<body>
+
+  <!-- ORIGINAL WEBSITE HEADER -->
+
+  <header class="site-header">
+
+    <div class="container header-inner">
+
+      <a href="index.html" class="logo">
+
+        <img src="images/voiceforchoicelogo.png"
+             alt="The Pro Choice Australia">
+
+        <div class="logo-text">
+          Her Right to Know<span>Australia</span>
+        </div>
+
+      </a>
+
+      <button class="nav-toggle"
+              aria-label="Open menu"
+              aria-expanded="false">
+
+        <svg viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2">
+
+          <path d="M4 6h16M4 12h16M4 18h16"/>
+
+        </svg>
+
+      </button>
+
+      <nav class="main-nav">
+
+        <ul class="nav-list">
+
+          <li><a href="index.html">Home</a></li>
+
+          <li>
+
+            <button type="button" class="has-dropdown">
+              Women's Health ▾
+            </button>
+
+            <div class="dropdown">
+
+              <a href="health.html">Overview</a>
+
+              <a href="health.html#menstrual">
+                Menstrual Health
+              </a>
+
+              <a href="health.html#endometriosis">
+                Endometriosis
+              </a>
+
+              <a href="health.html#pcos">PCOS</a>
+
+              <a href="health.html#contraception">
+                Contraception
+              </a>
+
+              <a href="health.html#abortion-health">
+                Abortion Care
+              </a>
+
+              <a href="health.html#menopause">
+                Menopause
+              </a>
+
+              <a href="health.html#mental">
+                Mental Health
+              </a>
+
+            </div>
+
+          </li>
+
+          <li>
+            <a href="rights.html">Rights &amp; Equality</a>
+          </li>
+
+          <li>
+            <a href="abortion.html">Understanding Abortion</a>
+          </li>
+
+          <li>
+            <a href="learn.html">Learn &amp; Explore</a>
+          </li>
+
+          <li>
+            <a href="donate.html">Donate &amp; Support</a>
+          </li>
+
+          <li><a href="help.html">Get Help</a></li>
+
+          <li><a href="news.html">News</a></li>
+
+          <li>
+            <a href="about.html"
+               class="active"
+               aria-current="page">About</a>
+          </li>
+
+          <li><a href="contact.html">Contact</a></li>
+
+        </ul>
+
+      </nav>
+
+      <div class="header-actions">
+
+        <button class="search-toggle" aria-label="Search">
+
+          <svg width="18"
+               height="18"
+               viewBox="0 0 24 24"
+               fill="none"
+               stroke="currentColor"
+               stroke-width="2">
+
+            <circle cx="11" cy="11" r="8"/>
+            <path d="m21 21-4.3-4.3"/>
+
+          </svg>
+
+        </button>
+
+        <button class="theme-toggle"
+                aria-label="Toggle dark mode">
+
+          <svg width="18"
+               height="18"
+               viewBox="0 0 24 24"
+               fill="none"
+               stroke="currentColor"
+               stroke-width="2">
+
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+
+          </svg>
+
+        </button>
+
+      </div>
+
+    </div>
+
+  </header>
+
+
+  <!-- ORIGINAL SEARCH OVERLAY -->
+
+  <div class="search-overlay">
+
+    <div class="search-box">
+
+      <input type="search"
+             placeholder="Search…"
+             aria-label="Search website">
+
+    </div>
+
+  </div>
+
+
+  <!-- NEW ABOUT PAGE -->
+
+  <main class="vfc-about">
+
+
+    <!-- HERO -->
+
+    <section class="vfc-hero">
+
+      <span class="vfc-eyebrow">
+        THE PURPOSE BEHIND THE PLATFORM
+      </span>
+
+      <h1>
+        More than a voice.<br>
+        <span>A vision for change.</span>
+      </h1>
+
+      <p class="vfc-hero-subtitle">
+        Every voice matters. Every body deserves autonomy.
+        Every person deserves access to care.
+      </p>
+
+      <p>
+        Her Right to Know is an independent Australian platform
+        dedicated to women's health, reproductive rights,
+        bodily autonomy and gender equality.
+      </p>
+
+      <div class="vfc-buttons">
+
+        <a href="#our-story"
+           class="vfc-button vfc-button-primary">
+          Discover our story
+        </a>
+
+        <a href="#our-founder"
+           class="vfc-button vfc-button-secondary">
+          Meet our founder
+        </a>
+
+      </div>
+
+    </section>
+
+
+    <!-- OUR STORY -->
+
+    <section class="vfc-story" id="our-story">
+
+      <span class="vfc-eyebrow">
+        WHERE IT ALL BEGAN
+      </span>
+
+      <h2>Why we exist</h2>
+
+      <div class="vfc-story-highlight">
+
+        <p class="vfc-statement">
+          Why is women's health still surrounded by
+          silence, stigma and misinformation?
+        </p>
+
+      </div>
+
+      <p>
+        Why do some women spend years searching for a
+        diagnosis? Why are essential menstrual products
+        still inaccessible to some Australians? Why does
+        misinformation continue to influence deeply
+        personal healthcare decisions?
+      </p>
+
+      <p>
+        These are the questions that inspired Her Right to Know.
+      </p>
+
+      <p>
+        Women's health is more than reproductive healthcare.
+        It encompasses physical and psychological wellbeing,
+        access to essential resources, informed decision-making,
+        equality and the ability to navigate healthcare
+        systems with dignity.
+      </p>
+
+      <p>
+        We believe that knowledge should be accessible,
+        healthcare should be equitable, and personal decisions
+        should be informed by evidence rather than stigma,
+        misinformation or judgement.
+      </p>
+
+      <p>
+        Her Right to Know was created to bring these
+        conversations together in one accessible space —
+        transforming information into understanding,
+        understanding into empowerment, and empowerment
+        into meaningful change.
+      </p>
+
+    </section>
+
+
+    <!-- FOUR PILLARS -->
+
+    <section class="vfc-section">
+
+      <div class="vfc-section-heading">
+
+        <span class="vfc-eyebrow">
+          THE FOUNDATION OF OUR WORK
+        </span>
+
+        <h2>Our four pillars</h2>
+
+        <p>Four principles. One shared purpose.</p>
+
+      </div>
+
+      <div class="vfc-pillars">
+
+
+        <!-- EDUCATE -->
+
+        <article class="vfc-pillar vfc-lavender">
+
+          <div class="vfc-pillar-icon">
+
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+
+              <path d="M12 7C9 4 5 4 2 5v15c4-1 7-1 10 2
+                       3-3 6-3 10-2V5c-3-1-7-1-10 2z"/>
+
+              <path d="M12 7v15"/>
+
+            </svg>
+
+          </div>
+
+          <h3>Educate</h3>
+
+          <span class="vfc-pillar-tagline">
+            Knowledge without barriers.
+          </span>
+
+          <p>
+            We aim to make complex medical, scientific
+            and legal information accessible through
+            evidence-based educational resources.
+          </p>
+
+        </article>
+
+
+        <!-- ADVOCATE -->
+
+        <article class="vfc-pillar vfc-peach">
+
+          <div class="vfc-pillar-icon">
+
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+
+              <path d="M3 9h5l12-5v16l-12-5H3z"/>
+
+              <path d="m6 15 2 6h4l-3-6"/>
+
+              <path d="M22 9v6"/>
+
+            </svg>
+
+          </div>
+
+          <h3>Advocate</h3>
+
+          <span class="vfc-pillar-tagline">
+            Conversations that matter.
+          </span>
+
+          <p>
+            We highlight inequalities, barriers and
+            misconceptions affecting women's health,
+            encouraging informed and respectful
+            conversations.
+          </p>
+
+        </article>
+
+
+        <!-- EMPOWER -->
+
+        <article class="vfc-pillar vfc-pink">
+
+          <div class="vfc-pillar-icon">
+
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+
+              <path d="M12 2l2.5 7.5L22 12l-7.5 2.5L12 22
+                       l-2.5-7.5L2 12l7.5-2.5z"/>
+
+              <path d="M5 2v4M3 4h4"/>
+
+              <path d="M19 18v4M17 20h4"/>
+
+            </svg>
+
+          </div>
+
+          <h3>Empower</h3>
+
+          <span class="vfc-pillar-tagline">
+            Confidence through understanding.
+          </span>
+
+          <p>
+            We believe individuals deserve the knowledge,
+            confidence and freedom to make informed
+            decisions about their bodies, healthcare
+            and futures.
+          </p>
+
+        </article>
+
+
+        <!-- SUPPORT -->
+
+        <article class="vfc-pillar vfc-sage">
+
+          <div class="vfc-pillar-icon">
+
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+
+              <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7
+                       l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8
+                       L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/>
+
+              <path d="M7 12h3l2-4 2 7 2-3h2"/>
+
+            </svg>
+
+          </div>
+
+          <h3>Support</h3>
+
+          <span class="vfc-pillar-tagline">
+            Turning awareness into action.
+          </span>
+
+          <p>
+            We connect individuals with practical resources,
+            healthcare services, support organisations
+            and opportunities to contribute to meaningful
+            initiatives.
+          </p>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- =====================================
+         FOUNDER SECTION
+         PERSONALISE THIS SECTION
+         ===================================== -->
+
+    <section class="vfc-founder" id="our-founder">
+
+      <div class="vfc-section-heading">
+
+        <span class="vfc-eyebrow">
+          MEET OUR FOUNDER
+        </span>
+
+        <h2>The person behind the purpose.</h2>
+
+        <p>
+          A passion for women's health. A belief in bodily
+          autonomy. A commitment to meaningful change.
+        </p>
+
+      </div>
+
+      <div class="vfc-founder-grid">
+
+        
+<!-- FOUNDER PORTRAIT -->
+
+<div class="vfc-founder-portrait">
+
+  <img src="images/founderphoto.png"
+       alt="Founder of Her Right to Know"
+       loading="lazy">
+
+  <div class="vfc-founder-caption">
+
+    <h3>Molly Deller-Smith</h3>
+
+    <span>Founder of Her Right to Know</span>
+
+  </div>
+
+</div>
+
+        <!-- FOUNDER BIOGRAPHY -->
+
+        <div class="vfc-founder-bio">
+
+          <span class="vfc-eyebrow">OUR FOUNDER</span>
+
+          <h2>Molly Deller-Smith</h2>
+
+          <p class="vfc-founder-role">
+            Founder &amp; Women's Health Advocate
+          </p>
+
+          <!-- FILL IN PARAGRAPH ONE -->
+
+          <p>
+I began advocating for women's health and developing Her Right to Know at the age of 17. From a young age, I knew I wanted to become a doctor. At 12, I discovered the field of obstetrics and gynaecology, and around that same time, I began recognising the inequalities within women's healthcare. I became increasingly aware of women's experiences within the medical system and how little we were being taught about our own bodies. What began as an interest in medicine gradually developed into a passion for women's health, reproductive rights and gender equality.
+          </p>
+
+          <!-- FILL IN PARAGRAPH TWO -->
+
+          <p>
+When you personally experience what it feels like not to be taken seriously, these issues begin to resonate differently. However, being a woman also means being part of a much larger community. I struggled to understand why so many women continued to feel unheard, misunderstood and overlooked. Something clicked, and I realised that I could no longer simply acknowledge these inequalities without wanting to do something about them. Women's concerns deserve to be heard, understood and addressed, rather than dismissed or normalised.
+          </p>
+
+          <!-- FILL IN PARAGRAPH THREE -->
+
+          <p>I independently founded Her Right to Know, initially creating educational social media content addressing arguments and misconceptions surrounding abortion, particularly those within the pro-life movement. I wanted to establish a platform driven not only by passion, but by credible evidence and scientific understanding.</p>
+          <p>In 2026, I graduated from secondary school, having served as Student Wellbeing Prefect. Throughout my leadership journey, I coordinated wellbeing initiatives, organised an awareness walk in support of women affected by sexual and domestic violence, and reached out to local decision-makers to advocate for change. I realised that although my voice may be small today, if I begin using it now rather than waiting until I am older, I may have already made a meaningful difference by then.</p>
+
+          <!-- FILL IN PARAGRAPH FOUR -->
+
+          <p>
+In 2027, I hope to commence a Bachelor of Midwifery before pursuing a Doctor of Medicine and completing specialist training in obstetrics and gynaecology.</p>
+
+<p>Beyond becoming an obstetrician and gynaecologist, my long-term ambitions include pursuing further training in neonatal surgery and undertaking studies in biotechnology. I hope to combine clinical medicine, surgical expertise, scientific research and technological innovation to contribute to advancements in healthcare for women and newborns.</p>
+
+<p>Ultimately, I aspire not only to practise medicine, but to contribute to its advancement.</p>
+          
+
+
+          <div class="vfc-founder-tags">
+
+            <span>Women's Health</span>
+
+            <span>Reproductive Rights</span>
+
+            <span>Community Advocacy</span>
+
+            <span>Health Education</span>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- PERSONAL MESSAGE FROM FOUNDER -->
+
+      <div class="vfc-founder-message">
+
+        <span class="vfc-quote-mark" aria-hidden="true">
+          &ldquo;
+        </span>
+
+        <span class="vfc-eyebrow">
+          A MESSAGE FROM OUR FOUNDER
+        </span>
+
+        <h3>In my own words</h3>
+
+        <blockquote>
+
+          <!-- PERSONAL MESSAGE PARAGRAPH ONE -->
+
+          <p>
+I established Her Right to Know because I want more women to understand their bodies, discover the strength of their own voices and feel empowered to advocate for their health.</p>
+
+<p>Every girl and every woman deserves to understand her body. Despite living in an era of extraordinary medical and technological advancements, there remain so many unanswered questions surrounding women's health.</p>
+
+<p>My hope is that Her Right to Know develops into more than an educational platform. I want it to become a community where knowledge is shared, experiences are valued, conversations are encouraged and individuals feel empowered to challenge existing inequalities.</p>
+
+<p>I believe that by bringing people together through education, understanding and collective action, we can inspire meaningful and lasting change.</p>
+
+
+        </blockquote>
+
+        <div class="vfc-founder-signature">
+
+          <span class="vfc-signature-name">
+            Molly Deller-Smith
+          </span>
+
+          <span>Founder, Her Right to Know</span>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- MISSION AND VISION -->
+
+    <section class="vfc-section">
+
+      <div class="vfc-section-heading">
+
+        <span class="vfc-eyebrow">LOOKING FORWARD</span>
+
+        <h2>Our purpose and our future</h2>
+
+      </div>
+
+      <div class="vfc-mission-grid">
+
+        <article class="vfc-mission-card vfc-peach">
+
+          <span class="vfc-eyebrow">WHAT WE DO</span>
+
+          <h2>Our mission</h2>
+
+          <h3>
+            Bridging the gap between information,
+            understanding and action.
+          </h3>
+
+          <p>
+            Through accessible education, respectful
+            advocacy and practical support, Her Right to Know aims to improve awareness of women's
+            health, reproductive rights and the barriers
+            that prevent individuals from accessing
+            equitable healthcare.
+          </p>
+
+          <p>
+            We also aim to connect communities with
+            established support organisations and develop
+            initiatives that address period poverty and
+            improve access to essential resources.
+          </p>
+
+        </article>
+
+        <article class="vfc-mission-card vfc-sage">
+
+          <span class="vfc-eyebrow">
+            WHERE WE WANT TO GO
+          </span>
+
+          <h2>Our vision</h2>
+
+          <h3>
+            A future where women's health is understood,
+            respected and prioritised.
+          </h3>
+
+          <p>
+            We envision a world where women and people
+            who menstruate have reliable information,
+            respectful healthcare, access to essential
+            resources and the freedom to make informed
+            decisions about their own bodies and lives.
+          </p>
+
+          <p>
+            A future where financial circumstances,
+            discrimination, stigma and geographical
+            barriers do not prevent individuals from
+            receiving appropriate care.
+          </p>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- THE FUTURE WE ENVISION -->
+
+    <section class="vfc-future">
+
+      <span class="vfc-eyebrow">
+        THE CHANGE WE HOPE TO SEE
+      </span>
+
+      <h2>Imagine a future where...</h2>
+
+      <div class="vfc-future-grid">
+
+        <div class="vfc-future-item">
+
+          <span aria-hidden="true">01</span>
+
+          <p>
+            Women's health concerns are taken seriously.
+          </p>
+
+        </div>
+
+        <div class="vfc-future-item">
+
+          <span aria-hidden="true">02</span>
+
+          <p>
+            Menstruation is no longer surrounded by shame.
+          </p>
+
+        </div>
+
+        <div class="vfc-future-item">
+
+          <span aria-hidden="true">03</span>
+
+          <p>
+            Essential menstrual products are accessible
+            to everyone who needs them.
+          </p>
+
+        </div>
+
+        <div class="vfc-future-item">
+
+          <span aria-hidden="true">04</span>
+
+          <p>
+            Reproductive healthcare decisions are respected
+            and free from coercion.
+          </p>
+
+        </div>
+
+        <div class="vfc-future-item">
+
+          <span aria-hidden="true">05</span>
+
+          <p>
+            Medical research reflects the diversity
+            of the people it serves.
+          </p>
+
+        </div>
+
+        <div class="vfc-future-item">
+
+          <span aria-hidden="true">06</span>
+
+          <p>
+            Financial circumstances do not determine
+            access to essential healthcare.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- OUR VALUES -->
+
+    <section class="vfc-section">
+
+      <div class="vfc-section-heading">
+
+        <span class="vfc-eyebrow">
+          OUR GUIDING PRINCIPLES
+        </span>
+
+        <h2>What we stand for</h2>
+
+      </div>
+
+      <div class="vfc-values">
+
+        <article class="vfc-value">
+
+          <span class="vfc-value-number">01</span>
+
+          <div>
+
+            <h3>Evidence over misinformation.</h3>
+
+            <p>
+              We prioritise credible medical and scientific
+              information while acknowledging uncertainty,
+              emerging evidence and the limitations of
+              existing research.
+            </p>
+
+          </div>
+
+        </article>
+
+        <article class="vfc-value">
+
+          <span class="vfc-value-number">02</span>
+
+          <div>
+
+            <h3>Autonomy over coercion.</h3>
+
+            <p>
+              We respect the right of individuals to
+              make informed decisions about their own
+              bodies, healthcare and futures.
+            </p>
+
+          </div>
+
+        </article>
+
+        <article class="vfc-value">
+
+          <span class="vfc-value-number">03</span>
+
+          <div>
+
+            <h3>Compassion over judgement.</h3>
+
+            <p>
+              Personal experiences are complex and deserve
+              sensitivity, understanding and respect.
+              Serious conversations should occur without
+              shame or sensationalism.
+            </p>
+
+          </div>
+
+        </article>
+
+        <article class="vfc-value">
+
+          <span class="vfc-value-number">04</span>
+
+          <div>
+
+            <h3>Equality over exclusion.</h3>
+
+            <p>
+              Everyone deserves equitable access to
+              information, healthcare and essential
+              resources, regardless of their background,
+              identity or circumstances.
+            </p>
+
+          </div>
+
+        </article>
+
+        <article class="vfc-value">
+
+          <span class="vfc-value-number">05</span>
+
+          <div>
+
+            <h3>Action beyond awareness.</h3>
+
+            <p>
+              Raising awareness is only one part of
+              creating meaningful change. Practical
+              support, accessible resources and
+              community involvement matter too.
+            </p>
+
+          </div>
+
+        </article>
+
+        <article class="vfc-value">
+
+          <span class="vfc-value-number">06</span>
+
+          <div>
+
+            <h3>Transparency builds trust.</h3>
+
+            <p>
+              We aim to communicate openly about our
+              sources, organisational activities,
+              limitations and future ambitions.
+            </p>
+
+          </div>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- CHARITABLE INITIATIVES -->
+
+    <section class="vfc-impact">
+
+      <span class="vfc-eyebrow">BEYOND EDUCATION</span>
+
+      <h2>Turning awareness into action.</h2>
+
+      <p class="vfc-statement">
+        Awareness is the beginning, not the destination.
+      </p>
+
+      <p>
+        Her Right to Know is more than an educational
+        platform. Our long-term ambition is to develop
+        practical initiatives that respond to the
+        challenges affecting women's health and wellbeing.
+      </p>
+
+      <p>
+        One of our key areas of focus is menstrual equity.
+        No individual should have to choose between
+        purchasing essential menstrual products and
+        meeting other basic needs.
+      </p>
+
+      <p>
+        While we work towards establishing our own
+        charitable initiatives, we direct supporters
+        to established organisations that provide
+        essential resources and services to those
+        in need.
+      </p>
+
+      <div class="vfc-impact-grid">
+
+        <article>
+
+          <h3>Menstrual equity</h3>
+
+          <p>
+            Improving awareness of period poverty and
+            supporting access to essential menstrual
+            products.
+          </p>
+
+        </article>
+
+        <article>
+
+          <h3>Health education</h3>
+
+          <p>
+            Making reliable women's health information
+            more accessible, understandable and
+            inclusive.
+          </p>
+
+        </article>
+
+        <article>
+
+          <h3>Community support</h3>
+
+          <p>
+            Connecting individuals with established
+            organisations, practical resources and
+            support services.
+          </p>
+
+        </article>
+
+      </div>
+
+      <a href="donate.html"
+         class="vfc-button vfc-button-primary">
+        Explore our initiatives
+      </a>
+
+    </section>
+
+
+    <!-- EDITORIAL STANDARDS -->
+
+    <section class="vfc-section">
+
+      <div class="vfc-section-heading">
+
+        <span class="vfc-eyebrow">
+          ACCOUNTABILITY &amp; TRANSPARENCY
+        </span>
+
+        <h2>Our commitment to accuracy</h2>
+
+        <p>Trust begins with transparency.</p>
+
+      </div>
+
+      <p>
+        We recognise the responsibility that comes
+        with publishing information about health,
+        medicine and reproductive rights.
+      </p>
+
+      <p>
+        Our editorial approach prioritises reputable
+        Australian and international sources, including
+        government health departments, professional
+        medical organisations, peer-reviewed research
+        and established health organisations.
+      </p>
+
+      <div class="vfc-editorial-grid">
+
+        <article>
+
+          <h3>Scientific &amp; medical evidence</h3>
+
+          <p>
+            Information supported by credible research,
+            clinical evidence and established medical
+            knowledge.
+          </p>
+
+        </article>
+
+        <article>
+
+          <h3>Legal frameworks</h3>
+
+          <p>
+            Legislation and regulatory requirements,
+            recognising that laws vary between
+            jurisdictions and may change over time.
+          </p>
+
+        </article>
+
+        <article>
+
+          <h3>Ethical perspectives</h3>
+
+          <p>
+            Ethical and philosophical considerations
+            that are clearly distinguished from
+            scientific evidence and legal requirements.
+          </p>
+
+        </article>
+
+      </div>
+
+      <p>
+        We acknowledge that medical knowledge develops,
+        legislation changes and individual healthcare
+        circumstances vary.
+      </p>
+
+      <p>
+        Our goal is not to tell individuals what
+        healthcare decisions to make, but to provide
+        information that supports informed decision-making.
+      </p>
+
+    </section>
+
+
+    <!-- CALL TO ACTION -->
+
+    <section class="vfc-cta">
+
+      <span class="vfc-eyebrow">THE NEXT CHAPTER</span>
+
+      <h2>Be part of the change.</h2>
+
+      <p>
+        Meaningful change begins with awareness,
+        but it grows through collective action.
+      </p>
+
+      <p>
+        Whether you are here to learn, find support,
+        challenge misconceptions or contribute to
+        an initiative, there is a place for you
+        at Her Right to Know.
+      </p>
+
+      <div class="vfc-buttons">
+
+        <a href="health.html"
+           class="vfc-button vfc-button-light">
+          Explore our resources
+        </a>
+
+        <a href="donate.html"
+           class="vfc-button vfc-button-outline">
+          Support our mission
+        </a>
+
+        <a href="contact.html"
+           class="vfc-button vfc-button-outline">
+          Contact us
+        </a>
+
+      </div>
+
+    </section>
+
+
+    <!-- IMPORTANT POLICIES -->
+
+    <section class="vfc-policies">
+
+      <div class="vfc-section-heading">
+
+        <span class="vfc-eyebrow">
+          OUR RESPONSIBILITIES
+        </span>
+
+        <h2>Transparency &amp; important information</h2>
+
+      </div>
+
+
+      <!-- EDITORIAL POLICY -->
+
+      <details id="editorial">
+
+        <summary>Editorial &amp; Research Standards</summary>
+
+        <div class="vfc-policy-content">
+
+          <p>
+            Her Right to Know aims to prioritise reputable
+            Australian and international medical,
+            scientific and legal sources.
+          </p>
+
+          <p>
+            Content should be reviewed periodically
+            to reflect developments in medical research,
+            clinical guidelines and Australian legislation.
+          </p>
+
+          <p>
+            We acknowledge the limitations of existing
+            research and aim to distinguish established
+            evidence from ethical perspectives and
+            emerging findings.
+          </p>
+
+          <p>
+            If you identify an error or outdated
+            information, please contact us through
+            our <a href="contact.html">Contact page</a>.
+          </p>
+
+        </div>
+
+      </details>
+
+
+      <!-- MEDICAL DISCLAIMER -->
+
+      <details id="disclaimer">
+
+        <summary>Medical Disclaimer</summary>
+
+        <div class="vfc-policy-content">
+
+          <p>
+            This website provides general educational
+            information only. It is not a substitute
+            for professional medical advice, diagnosis
+            or treatment.
+          </p>
+
+          <p>
+            Always seek the advice of a qualified
+            healthcare provider with any questions
+            you may have regarding a medical condition
+            or healthcare decision.
+          </p>
+
+          <p>
+            Never disregard professional medical advice
+            or delay seeking it because of something
+            you have read on this website.
+          </p>
+
+          <p>
+            In an emergency in Australia, call
+            <a href="tel:000">000</a>.
+          </p>
+
+        </div>
+
+      </details>
+
+
+      <!-- PRIVACY POLICY -->
+
+      <details id="privacy">
+
+        <summary>Privacy</summary>
+
+        <div class="vfc-policy-content">
+
+          <p>
+            Her Right to Know recognises the importance
+            of protecting personal information,
+            particularly when individuals are
+            researching sensitive healthcare topics.
+          </p>
+
+          <!-- UPDATE BEFORE PUBLICATION -->
+
+          <p>
+            [Explain what personal information your
+            website collects, including contact forms,
+            analytics, cookies and third-party services.]
+          </p>
+
+          <p>
+            [Explain how information is stored,
+            used, protected and retained.]
+          </p>
+
+          <p>
+            For privacy-related enquiries, please
+            visit our
+            <a href="contact.html">Contact page</a>.
+          </p>
+
+        </div>
+
+      </details>
+
+
+      <!-- ORGANISATIONAL STATUS -->
+
+      <details id="charitable-status">
+
+        <summary>
+          Organisational &amp; Charitable Status
+        </summary>
+
+        <div class="vfc-policy-content">
+
+          <p>
+            Her Right to Know is an independent
+            educational and advocacy platform.
+          </p>
+
+          <p>
+            While we work towards establishing our
+            own charitable initiatives, supporters
+            are directed to established external
+            organisations.
+          </p>
+
+          <!-- UPDATE BEFORE PUBLICATION -->
+
+          <p>
+            [Insert current organisational registration
+            status and explain whether donations are
+            made directly to external organisations.]
+          </p>
+
+          <p>
+            For further information, visit our
+            <a href="donate.html">Donate &amp; Support</a>
+            page.
+          </p>
+
+        </div>
+
+      </details>
+
+    </section>
+
+  </main>
+
+
+  <!-- ORIGINAL WEBSITE FOOTER -->
+
+  <footer class="site-footer">
+
+    <div class="container">
+
+      <div class="footer-grid">
+
+        <div class="footer-col">
+
+          <h4>Her Right to Know</h4>
+
+          <p style="color:#D4C4D8;font-size:0.92rem;">
+            Educate. Advocate. Empower. Support.
+          </p>
+
+        </div>
+
+        <div class="footer-col">
+
+          <h4>Explore</h4>
+
+          <ul>
+
+            <li>
+              <a href="health.html">Women's Health</a>
+            </li>
+
+            <li>
+              <a href="abortion.html">
+                Understanding Abortion
+              </a>
+            </li>
+
+            <li>
+              <a href="rights.html">Rights &amp; Equality</a>
+            </li>
+
+            <li>
+              <a href="learn.html">Learn &amp; Explore</a>
+            </li>
+
+          </ul>
+
+        </div>
+
+        <div class="footer-col">
+
+          <h4>Support</h4>
+
+          <ul>
+
+            <li><a href="donate.html">Donate</a></li>
+
+            <li><a href="help.html">Get Help</a></li>
+
+            <li><a href="news.html">News</a></li>
+
+          </ul>
+
+        </div>
+
+        <div class="footer-col">
+
+          <h4>About</h4>
+
+          <ul>
+
+            <li>
+              <a href="about.html#our-story">Our Story</a>
+            </li>
+
+            <li>
+              <a href="about.html#our-founder">Our Founder</a>
+            </li>
+
+            <li>
+              <a href="about.html#disclaimer">Disclaimer</a>
+            </li>
+
+            <li>
+              <a href="about.html#privacy">Privacy</a>
+            </li>
+
+            <li>
+              <a href="contact.html">Contact</a>
+            </li>
+
+          </ul>
+
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+
+        <p>
+          &copy; 2026 Her Right to Know.
+          Educational platform — not a medical service.
+        </p>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+
+  <!-- ORIGINAL BACK TO TOP BUTTON -->
+
+  <button class="back-to-top" aria-label="Back to top">
+    ↑
+  </button>
+
+
+  <!-- ORIGINAL WEBSITE JAVASCRIPT -->
+
+  <script src="js/main.js"></script>
+
+
+  <!-- OPEN POLICIES WHEN LINKED FROM FOOTER -->
+
+  <script>
+
+    function openLinkedPolicy() {
+
+      const hash = window.location.hash;
+
+      if (!hash) return;
+
+      const target = document.getElementById(
+        hash.substring(1)
+      );
+
+      if (target && target.tagName === "DETAILS") {
+
+        target.open = true;
+
+        target.scrollIntoView({
+          block: "start",
+          behavior: "auto"
+        });
+
+      }
+
+    }
+
+    window.addEventListener("DOMContentLoaded", openLinkedPolicy);
+
+    window.addEventListener("hashchange", openLinkedPolicy);
+
+  </script>
+
+</body>
+
+</html>

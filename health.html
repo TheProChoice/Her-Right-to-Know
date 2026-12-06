@@ -1,0 +1,2049 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Women's Health | Her Right to Know</title>
+
+  <meta name="description" content="Evidence-based overviews of menstrual health, endometriosis, PCOS, contraception, menopause, sexual health, mental health and more.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+
+  <style>
+
+    /* ========================================
+       WOMEN'S HEALTH PAGE
+       HER RIGHT TO KNOW
+    ======================================== */
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    .health-page {
+      font-family: 'DM Sans', sans-serif;
+    }
+
+    .health-page h1,
+    .health-page h2,
+    .health-page h3 {
+      font-family: 'Lora', serif;
+      color: #493D4D;
+    }
+
+    /* PAGE INTRODUCTION */
+
+    .health-hero {
+      background: linear-gradient(
+        135deg,
+        #E5DDF3,
+        #F5E4E9,
+        #F9E7DB
+      );
+      padding: 55px 40px;
+      border-radius: 24px;
+      margin-bottom: 25px;
+      color: #493D4D;
+    }
+
+    .health-hero h1 {
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      margin: 0 0 18px;
+    }
+
+    .health-hero p {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      max-width: 780px;
+      margin: 0;
+    }
+
+    /* COLOUR PALETTE */
+
+    .health-pink {
+      background: #F5E4E9;
+    }
+
+    .health-purple {
+      background: #E5DDF3;
+    }
+
+    .health-green {
+      background: #DCE8D8;
+    }
+
+    .health-peach {
+      background: #F9E7DB;
+    }
+
+    /* TOPIC NAVIGATION */
+
+    .health-navigation {
+      margin: 35px 0 45px;
+      scroll-margin-top: 130px;
+    }
+
+    .health-navigation h2 {
+      margin-bottom: 20px;
+    }
+
+    .health-topic-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .health-topic-link {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      gap: 10px;
+      padding: 26px 15px;
+      border-radius: 16px;
+      border: 1px solid rgba(73, 61, 77, 0.08);
+      color: #493D4D !important;
+      text-decoration: none !important;
+      transition: transform 0.2s ease,
+                  box-shadow 0.2s ease;
+    }
+
+    .health-topic-link:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 6px 20px rgba(73, 61, 77, 0.12);
+    }
+
+    .health-topic-link strong {
+      font-size: 1rem;
+    }
+
+    .health-topic-link small {
+      color: #705579;
+      font-size: 0.8rem;
+    }
+
+    .health-topic-icon {
+      width: 48px;
+      height: 48px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(255, 255, 255, 0.65);
+      border-radius: 50%;
+    }
+
+    .health-topic-icon svg {
+      width: 25px;
+      height: 25px;
+      stroke: #493D4D;
+      stroke-width: 1.5;
+      fill: none;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    /* MAIN HEALTH SECTIONS */
+
+    .health-section {
+      border-radius: 24px;
+      padding: 32px;
+      margin: 35px 0;
+      border: 1px solid rgba(73, 61, 77, 0.08);
+      color: #493D4D;
+      scroll-margin-top: 130px;
+    }
+
+    .health-section > h2 {
+      font-size: clamp(1.6rem, 3vw, 2.1rem);
+      margin: 0 0 25px;
+    }
+
+    .health-section p {
+      line-height: 1.85;
+      margin-bottom: 16px;
+    }
+
+    .health-section p:last-child {
+      margin-bottom: 0;
+    }
+
+    .health-section a {
+      color: #705579;
+    }
+
+    /* INFORMATION BOXES */
+
+    .health-info-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+      align-items: start;
+      margin-bottom: 20px;
+    }
+
+    .health-info-box {
+      background: #FFFCF8;
+      border-radius: 16px;
+      padding: 25px;
+      border: 1px solid rgba(73, 61, 77, 0.07);
+      min-width: 0;
+      margin-bottom: 18px;
+    }
+
+    .health-info-grid > .health-info-box {
+      margin-bottom: 0;
+      height: 100%;
+      box-sizing: border-box;
+    }
+
+    .health-info-box h3 {
+      font-size: 1.2rem;
+      margin: 0 0 15px;
+    }
+
+    .health-info-box ul {
+      padding-left: 22px;
+      line-height: 1.8;
+    }
+
+    .health-info-box li {
+      margin-bottom: 10px;
+    }
+
+    .info-lavender {
+      background: #F5F0FA;
+    }
+
+    .info-peach {
+      background: #FFF5EC;
+    }
+
+    .info-green {
+      background: #EFF5EB;
+    }
+
+    .info-pink {
+      background: #FFF0F3;
+    }
+
+    /* REFERENCES */
+
+    .health-page .references {
+      background: #F3EFF8;
+      border: 1px solid #DCD0EB;
+      border-left: 4px solid #9B829F;
+      border-radius: 14px;
+      padding: 25px;
+      margin-top: 24px;
+      color: #493D4D;
+    }
+
+    .health-page .references h3 {
+      margin: 0 0 12px;
+      font-size: 1.2rem;
+    }
+
+    .health-page .references ul {
+      padding-left: 22px;
+      margin-bottom: 0;
+    }
+
+    .health-page .references li {
+      line-height: 1.7;
+      margin-bottom: 10px;
+    }
+
+    .health-page .references a {
+      color: #705579;
+      text-decoration: underline;
+      overflow-wrap: anywhere;
+    }
+
+    /* MEDICAL NOTES */
+
+    .health-page .medical-note,
+    .health-page .disclaimer {
+      background: #F3EFF8;
+      border-left: 4px solid #9B829F;
+      border-radius: 12px;
+      padding: 20px 24px;
+      color: #493D4D;
+      line-height: 1.8;
+      margin: 20px 0;
+    }
+
+    .health-page .medical-note p {
+      margin: 0;
+    }
+
+    /* TABLES */
+
+    .health-page .table-container {
+      overflow-x: auto;
+      border: 1px solid #DCD0EB;
+      border-radius: 12px;
+      margin: 18px 0;
+    }
+
+    .health-page .health-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.95rem;
+      line-height: 1.7;
+      color: #493D4D;
+    }
+
+    .health-page .health-table th {
+      background: #E5DDF3;
+      padding: 16px;
+      text-align: left;
+      font-weight: 600;
+    }
+
+    .health-page .health-table td {
+      padding: 16px;
+      vertical-align: top;
+      border-bottom: 1px solid #E5DDF3;
+    }
+
+    .health-page .health-table tbody tr:nth-child(odd) {
+      background: #FFFCF8;
+    }
+
+    .health-page .health-table tbody tr:nth-child(even) {
+      background: #F5F0FA;
+    }
+
+    .health-page .health-table tbody tr:hover {
+      background: #EEE7F5;
+    }
+
+    /* OTHER HEALTH TOPICS */
+
+    .health-page #other .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 25px;
+    }
+
+    .health-page #other .card {
+      border-radius: 16px;
+      border: 1px solid rgba(73, 61, 77, 0.08);
+      box-shadow: none;
+      overflow: hidden;
+      height: 100%;
+      color: #493D4D;
+    }
+
+    .health-page #other .card-body {
+      padding: 24px;
+    }
+
+    .health-page #other .card h3 {
+      font-size: 1.15rem;
+      margin: 0 0 15px;
+    }
+
+    .health-page #other .card p {
+      font-size: 0.95rem;
+      line-height: 1.8;
+    }
+
+    .health-page #other .card:nth-child(4n + 1) {
+      background: #FFFCF8;
+    }
+
+    .health-page #other .card:nth-child(4n + 2) {
+      background: #F9E7DB;
+    }
+
+    .health-page #other .card:nth-child(4n + 3) {
+      background: #E5EDE1;
+    }
+
+    .health-page #other .card:nth-child(4n + 4) {
+      background: #F5F0FA;
+    }
+
+    /* RETURN LINKS */
+
+    .health-return {
+      display: inline-block;
+      padding: 10px 18px;
+      margin-top: 22px;
+      border-radius: 30px;
+      background: #FFFCF8;
+      color: #705579 !important;
+      text-decoration: none !important;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    .health-bottom-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin: 35px 0;
+    }
+
+    /* DROPDOWN */
+
+    .health-dropdown-parent {
+      position: relative;
+    }
+
+    .health-dropdown-parent .dropdown {
+      min-width: 230px;
+      max-height: 70vh;
+      overflow-y: auto;
+    }
+
+    .health-dropdown-parent .dropdown[hidden] {
+      display: none !important;
+    }
+
+    .health-dropdown-parent .dropdown.health-menu-open {
+      display: block !important;
+      opacity: 1 !important;
+      visibility: visible !important;
+      pointer-events: auto !important;
+      transform: none !important;
+    }
+
+    .health-topic-link:focus-visible,
+    .health-return:focus-visible,
+    .health-dropdown-parent button:focus-visible {
+      outline: 3px solid #9B829F;
+      outline-offset: 4px;
+    }
+
+    /* TABLET */
+
+    @media (max-width: 1000px) {
+      .health-page #other .cards-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .health-section {
+        padding: 24px;
+      }
+    }
+
+    /* MOBILE */
+
+    @media (max-width: 650px) {
+
+      .health-topic-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+      }
+
+      .health-info-grid,
+      .health-page #other .cards-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .health-hero {
+        padding: 32px 24px;
+      }
+
+      .health-section {
+        padding: 18px;
+        border-radius: 18px;
+      }
+
+      .health-info-box {
+        padding: 20px;
+      }
+
+      .health-topic-link {
+        padding: 20px 12px;
+      }
+
+      .health-page .health-table th,
+      .health-page .health-table td {
+        padding: 12px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .health-topic-link {
+        transition: none;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- ========================================
+       ORIGINAL WEBSITE HEADER
+  ========================================= -->
+
+  <header class="site-header">
+    <div class="container header-inner">
+
+      <a href="index.html" class="logo">
+        <img src="images/voiceforchoicelogo.png" alt="Her Right to Know logo">
+        <div class="logo-text">
+          Her Right to Know<span>Australia</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle"
+              aria-label="Open menu"
+              aria-expanded="false">
+        <svg viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2">
+          <path d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+
+      <nav class="main-nav">
+        <ul class="nav-list">
+
+          <li><a href="index.html">Home</a></li>
+
+          <li class="health-dropdown-parent">
+
+            <button type="button"
+                    class="has-dropdown"
+                    id="health-dropdown-button"
+                    aria-expanded="false"
+                    aria-controls="health-dropdown">
+              Women's Health ▾
+            </button>
+
+            <div class="dropdown"
+                 id="health-dropdown"
+                 hidden>
+
+              <a href="health.html">Overview</a>
+              <a href="health.html#menstrual">Menstrual Health</a>
+              <a href="health.html#endometriosis">Endometriosis</a>
+              <a href="health.html#pcos">PCOS</a>
+              <a href="health.html#contraception">Contraception</a>
+              <a href="health.html#abortion-health">Abortion Care</a>
+              <a href="health.html#maternal">Maternal Health</a>
+              <a href="health.html#menopause">Menopause</a>
+              <a href="health.html#mental">Mental Health</a>
+              <a href="health.html#other">Other Health Topics</a>
+
+            </div>
+          </li>
+
+          <li><a href="rights.html">Rights &amp; Equality</a></li>
+          <li><a href="abortion.html">Understanding Abortion</a></li>
+          <li><a href="learn.html">Learn &amp; Explore</a></li>
+          <li><a href="donate.html">Donate &amp; Support</a></li>
+          <li><a href="help.html">Get Help</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+
+        <button class="search-toggle" aria-label="Search">
+          <svg width="18" height="18"
+               viewBox="0 0 24 24"
+               fill="none"
+               stroke="currentColor"
+               stroke-width="2">
+            <circle cx="11" cy="11" r="8"/>
+            <path d="m21 21-4.3-4.3"/>
+          </svg>
+        </button>
+
+        <button class="theme-toggle" aria-label="Toggle dark mode">
+          <svg width="18" height="18"
+               viewBox="0 0 24 24"
+               fill="none"
+               stroke="currentColor"
+               stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+
+      </div>
+    </div>
+  </header>
+
+  <div class="search-overlay">
+    <div class="search-box">
+      <input type="search" placeholder="Search…">
+    </div>
+  </div>
+
+  <!-- ========================================
+       WOMEN'S HEALTH CONTENT
+  ========================================= -->
+
+  <main class="health-page">
+
+    <section class="section" style="padding-top:3rem;">
+      <div class="container">
+
+        <!-- PAGE INTRODUCTION -->
+
+        <div class="health-hero">
+
+          <h1>Women's Health</h1>
+
+          <p>Accessible overviews of common and important topics. These are educational summaries — not personal medical advice. Always consult a qualified health professional for your own care.</p>
+
+        </div>
+
+        <div class="disclaimer">
+          Content is general. Symptoms, diagnosis and treatment vary widely. Seek individual medical advice. Sources include major health organisations and professional guidelines.
+        </div>
+
+        <!-- QUICK NAVIGATION -->
+
+        <nav class="health-navigation"
+             id="health-topics"
+             aria-label="Women's health topics">
+
+          <h2>Explore women's health</h2>
+
+          <div class="health-topic-grid">
+
+            <a href="#menstrual" class="health-topic-link health-pink">
+              <span class="health-topic-icon">
+                <svg viewBox="0 0 24 24">
+                  <rect x="3" y="5" width="18" height="16" rx="2"/>
+                  <path d="M7 3v4M17 3v4M3 10h18M8 15h2M14 15h2"/>
+                </svg>
+              </span>
+              <strong>Menstrual Health</strong>
+              <small>Explore ↓</small>
+            </a>
+
+            <a href="#endometriosis" class="health-topic-link health-purple">
+              <span class="health-topic-icon">
+                <svg viewBox="0 0 24 24">
+                  <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/>
+                  <path d="M3 12h5l2-4 3 8 2-4h6"/>
+                </svg>
+              </span>
+              <strong>Endometriosis</strong>
+              <small>Explore ↓</small>
+            </a>
+
+            <a href="#pcos" class="health-topic-link health-green">
+              <span class="health-topic-icon">
+                <svg viewBox="0 0 24 24">
+                  <path d="M2 12h5l3-8 4 16 3-8h5"/>
+                </svg>
+              </span>
+              <strong>PCOS</strong>
+              <small>Explore ↓</small>
+            </a>
+
+            <a href="#contraception" class="health-topic-link health-peach">
+              <span class="health-topic-icon">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z"/>
+                  <path d="m9 12 2 2 4-4"/>
+                </svg>
+              </span>
+              <strong>Contraception</strong>
+              <small>Explore ↓</small>
+            </a>
+
+            <a href="#abortion-health" class="health-topic-link health-purple">
+              <span class="health-topic-icon">
+                <svg viewBox="0 0 24 24">
+                  <rect x="3" y="5" width="18" height="16" rx="3"/>
+                  <path d="M9 5V3h6v2M12 9v8M8 13h8"/>
+                </svg>
+              </span>
+              <strong>Abortion Care</strong>
+              <small>Explore ↓</small>
+            </a>
+
+            <a href="#maternal" class="health-topic-link health-pink">
+              <span class="health-topic-icon">
+                <svg viewBox="0 0 24 24">
+                  <circle cx="12" cy="12" r="9"/>
+                  <path d="M9 10h.01M15 10h.01M9 15q3 3 6 0M12 3q4 4 0 5"/>
+                </svg>
+              </span>
+              <strong>Maternal Health</strong>
+              <small>Explore ↓</small>
+            </a>
+
+            <a href="#menopause" class="health-topic-link health-peach">
+              <span class="health-topic-icon">
+                <svg viewBox="0 0 24 24">
+                  <circle cx="12" cy="12" r="3"/>
+                  <path d="M12 9C5 1 1 11 9 12C1 13 5 23 12 15C19 23 23 13 15 12C23 11 19 1 12 9z"/>
+                </svg>
+              </span>
+              <strong>Menopause</strong>
+              <small>Explore ↓</small>
+            </a>
+
+            <a href="#mental" class="health-topic-link health-green">
+              <span class="health-topic-icon">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 18V5a3 3 0 0 0-6-1 4 4 0 0 0-2 7 4 4 0 0 0 1 7 4 4 0 0 0 7 0z"/>
+                  <path d="M12 18V5a3 3 0 0 1 6-1 4 4 0 0 1 2 7 4 4 0 0 1-1 7 4 4 0 0 1-7 0z"/>
+                </svg>
+              </span>
+              <strong>Mental Health</strong>
+              <small>Explore ↓</small>
+            </a>
+
+            <a href="#other" class="health-topic-link health-purple">
+              <span class="health-topic-icon">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 7C9 4 5 4 2 5v15c4-1 7-1 10 2 3-3 6-3 10-2V5c-3-1-7-1-10 2zM12 7v15"/>
+                </svg>
+              </span>
+              <strong>Other Health Topics</strong>
+              <small>Explore ↓</small>
+            </a>
+
+          </div>
+        </nav>
+
+        <!-- ========================================
+             MENSTRUAL HEALTH
+        ========================================= -->
+
+        <section id="menstrual" class="health-section health-pink">
+
+          <h2>Menstrual health</h2>
+
+          <div class="health-info-box">
+
+            <h3>Understanding menstruation</h3>
+
+            <p>Menstruation is a normal physiological process that forms part of the reproductive cycle. The menstrual cycle is regulated by hormonal changes that prepare the body for a potential pregnancy. If pregnancy does not occur, the uterine lining is shed, resulting in menstrual bleeding.</p>
+
+            <p>In adults, menstrual cycles typically range from approximately 21–35 days, with menstrual bleeding generally lasting between two and seven days. Cycle length, bleeding patterns and associated symptoms can vary between individuals and throughout different stages of life, particularly during adolescence and perimenopause.</p>
+
+          </div>
+
+          <div class="health-info-box info-lavender">
+
+            <h3>Menstrual symptoms</h3>
+
+            <p>Although some discomfort during menstruation is common, severe menstrual pain, excessively heavy bleeding, persistent irregularities or symptoms that interfere with daily activities should not be dismissed as a normal part of menstruation. These symptoms may be associated with underlying conditions such as endometriosis, adenomyosis, polycystic ovary syndrome (PCOS) or uterine fibroids. Tracking menstrual cycles and associated symptoms may help individuals recognise changes and support discussions with healthcare professionals.</p>
+
+          </div>
+
+          <div class="health-info-grid">
+
+            <div class="health-info-box info-peach">
+
+              <h3>Period poverty</h3>
+
+              <p><strong>Period poverty</strong> — Period poverty refers to inadequate access to affordable and appropriate menstrual products, sanitation facilities, menstrual health education and resources necessary to manage menstruation safely and with dignity.</p>
+
+              <p>In Australia, financial hardship, housing insecurity, geographical isolation and limited access to essential services can create barriers to adequate menstrual care. These barriers may contribute to missed educational and employment opportunities, social exclusion, psychological distress and difficulties maintaining menstrual hygiene.</p>
+
+            </div>
+
+            <div class="health-info-box info-green">
+
+              <h3>Menstrual equity</h3>
+
+              <p>Menstrual equity extends beyond the affordability of period products. It encompasses equitable access to menstrual healthcare, accurate education, appropriate sanitation facilities and an environment free from menstrual stigma and discrimination.</p>
+
+              <p>Australian charities, community organisations and government initiatives work to address period poverty through product distribution, educational programs and improved access to essential resources. Access to menstrual products is an issue of health, dignity and social equity rather than simply personal convenience.</p>
+
+            </div>
+
+          </div>
+
+          <div class="health-info-box">
+
+            <p>Visit <a href="donate.html">Donate</a> and <a href="help.html">Get Help</a> pages to explore organisations addressing period poverty and learn how you can contribute or access assistance.</p>
+
+          </div>
+
+          <a href="#health-topics" class="health-return">
+            ↑ Back to health topics
+          </a>
+
+        </section>
+
+        <!-- ========================================
+             ENDOMETRIOSIS
+        ========================================= -->
+
+        <section id="endometriosis" class="health-section health-purple">
+
+          <h2>Endometriosis</h2>
+
+          <div class="health-info-box">
+
+            <h3>Understanding endometriosis</h3>
+
+            <p>Endometriosis is a chronic inflammatory condition characterised by the presence of tissue similar to the lining of the uterus (the endometrium) outside the uterus. This tissue can contribute to inflammation, scar tissue formation and adhesions, potentially affecting surrounding organs and structures.</p>
+
+          </div>
+
+          <div class="health-info-grid">
+
+            <div class="health-info-box info-peach">
+
+              <h3>Signs and symptoms</h3>
+
+              <p>Symptoms vary considerably between individuals and may include severe menstrual pain, persistent pelvic pain, pain during sexual intercourse, painful bowel movements, urinary symptoms, fatigue and difficulties with fertility. Some individuals experience few or no noticeable symptoms. The severity of symptoms does not necessarily correspond to the extent of the disease.</p>
+
+            </div>
+
+            <div class="health-info-box info-green">
+
+              <h3>Diagnosis and impact</h3>
+
+              <p>Endometriosis can significantly affect physical health, emotional wellbeing, education, employment, relationships and overall quality of life. Diagnosis may be delayed for several years, partly because symptoms can overlap with other medical conditions or be dismissed as a normal part of menstruation. Clinical assessment and medical imaging can support diagnosis, and surgery is not always required to establish a diagnosis or begin treatment.</p>
+
+            </div>
+
+          </div>
+
+          <div class="health-info-box info-pink">
+
+            <h3>Treatment and management</h3>
+
+            <p>There is currently no definitive cure for endometriosis. Management is individualised and may include pain management, hormonal treatments, specialist physiotherapy, multidisciplinary care and, where clinically appropriate, surgery. Treatment decisions depend on symptoms, medical history, fertility goals and informed patient preferences.</p>
+
+          </div>
+
+          <div class="medical-note">
+
+            <p>Early recognition, appropriate medical assessment and access to ongoing support can help individuals manage symptoms and improve their quality of life. Severe menstrual pain that interferes with everyday activities should not be dismissed as an unavoidable part of menstruation.</p>
+
+          </div>
+
+          <div class="references mt-2">
+
+            <h3>References &amp; Further Reading</h3>
+
+            <p>Explore the following evidence-based resources for further information about endometriosis, diagnosis, treatment and ongoing support.</p>
+
+            <ul>
+
+              <li>
+                <a href="https://www.who.int/news-room/fact-sheets/detail/endometriosis"
+                   target="_blank" rel="noopener noreferrer">
+                  World Health Organization — Endometriosis
+                </a>
+              </li>
+
+              <li>
+                <a href="https://www.healthdirect.gov.au/conditions/female-health/endometriosis"
+                   target="_blank" rel="noopener noreferrer">
+                  Healthdirect Australia — Endometriosis
+                </a>
+              </li>
+
+              <li>
+                <a href="https://ranzcog.edu.au/womens-health/endometriosis/"
+                   target="_blank" rel="noopener noreferrer">
+                  RANZCOG — Australian Living Evidence Guideline: Endometriosis
+                </a>
+              </li>
+
+              <li>
+                <a href="https://www.jeanhailes.org.au/health-topics/endometriosis/"
+                   target="_blank" rel="noopener noreferrer">
+                  Jean Hailes for Women's Health — Endometriosis
+                </a>
+              </li>
+
+              <li>
+                <a href="https://www.health.gov.au/news/australian-living-evidence-guideline-endometriosis"
+                   target="_blank" rel="noopener noreferrer">
+                  Australian Government — Australian Living Evidence Guideline: Endometriosis
+                </a>
+              </li>
+
+            </ul>
+          </div>
+
+          <a href="#health-topics" class="health-return">
+            ↑ Back to health topics
+          </a>
+
+        </section>
+
+        <!-- ========================================
+             PCOS
+        ========================================= -->
+
+        <section id="pcos" class="health-section health-green">
+
+          <h2>PCOS (Polycystic ovary syndrome)</h2>
+
+          <div class="health-info-box">
+
+            <h3>Understanding PCOS</h3>
+
+            <p>Polycystic ovary syndrome (PCOS) is a chronic hormonal and metabolic condition that can affect ovarian function, menstrual cycles, fertility and overall health. It is commonly associated with elevated androgen levels, irregular ovulation and, in some individuals, insulin resistance. Despite its name, the presence of ovarian cysts is not necessary for a diagnosis of PCOS.</p>
+
+          </div>
+
+          <div class="health-info-grid">
+
+            <div class="health-info-box info-peach">
+
+              <h3>Signs and symptoms</h3>
+
+              <p>Symptoms vary considerably between individuals and may include irregular or absent menstrual periods, difficulties with ovulation, acne, excessive facial or body hair growth (hirsutism), scalp hair thinning and fertility difficulties. PCOS can occur in individuals of any body size, and not everyone experiences the same symptoms.</p>
+
+            </div>
+
+            <div class="health-info-box info-lavender">
+
+              <h3>Causes and long-term health</h3>
+
+              <p>The exact cause of PCOS is not fully understood, although genetic, hormonal and metabolic factors are believed to contribute to its development. PCOS is also associated with an increased risk of certain long-term health conditions, including type 2 diabetes, endometrial hyperplasia and cardiovascular risk factors. Psychological wellbeing may also be affected, with research identifying increased rates of anxiety and depression among individuals with PCOS.</p>
+
+            </div>
+
+            <div class="health-info-box info-pink">
+
+              <h3>Diagnosis</h3>
+
+              <p>Diagnosis involves assessing medical history, symptoms and hormonal characteristics while excluding other conditions that may produce similar symptoms. In adults, diagnosis generally requires at least two of three established clinical criteria: ovulatory dysfunction, clinical or biochemical evidence of elevated androgens, and polycystic ovarian morphology. Diagnostic criteria differ for adolescents because normal developmental changes during puberty can resemble PCOS.</p>
+
+            </div>
+
+            <div class="health-info-box">
+
+              <h3>Treatment and management</h3>
+
+              <p>Although there is currently no definitive cure for PCOS, its symptoms and associated health risks can be managed through individualised healthcare. Management may include hormonal treatments, management of metabolic health, fertility support, psychological support and regular medical monitoring. Treatment should reflect the individual's symptoms, health needs, reproductive goals and informed preferences.</p>
+
+            </div>
+
+          </div>
+
+          <div class="medical-note">
+
+            <p>Early recognition, accurate information and access to appropriate healthcare can improve symptom management, long-term health and quality of life. PCOS should be recognised as a complex health condition rather than solely a reproductive or fertility disorder.</p>
+
+          </div>
+
+          <div class="references mt-2">
+
+            <h3>References &amp; Further Reading</h3>
+
+            <p>Explore the following evidence-based resources for further information about PCOS (now known as PMOS), diagnosis, treatment and long-term health management.</p>
+
+            <ul>
+
+              <li>
+                <a href="https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome"
+                   target="_blank" rel="noopener noreferrer">
+                  World Health Organization — Polycystic Ovary Syndrome
+                </a>
+              </li>
+
+              <li>
+                <a href="https://www.healthdirect.gov.au/conditions/female-health/polycystic-ovarian-syndrome-pcos"
+                   target="_blank" rel="noopener noreferrer">
+                  Healthdirect Australia — PCOS
+                </a>
+              </li>
+
+              <li>
+                <a href="https://www.monash.edu/medicine/mchri/pcos/guideline"
+                   target="_blank" rel="noopener noreferrer">
+                  Monash University — International Evidence-Based Guideline for PCOS/PMOS
+                </a>
+              </li>
+
+              <li>
+                <a href="https://doi.org/10.5694/mja2.52432"
+                   target="_blank" rel="noopener noreferrer">
+                  Medical Journal of Australia (2024) — An Australian Perspective on PCOS Clinical Guidelines
+                </a>
+              </li>
+
+              <li>
+                <a href="https://doi.org/10.1093/ejendo/lvad096"
+                   target="_blank" rel="noopener noreferrer">
+                  European Journal of Endocrinology (2023) — International Evidence-Based Recommendations for PCOS
+                </a>
+              </li>
+
+            </ul>
+          </div>
+
+          <a href="#health-topics" class="health-return">
+            ↑ Back to health topics
+          </a>
+
+        </section>
+
+        <!-- ========================================
+             CONTRACEPTION
+        ========================================= -->
+
+        <section id="contraception" class="health-section health-peach">
+
+          <h2>Contraception</h2>
+
+          <div class="health-info-box">
+
+            <h3>Understanding contraception</h3>
+
+            <p>Contraception refers to methods used to prevent unintended pregnancy, allowing individuals to make informed decisions about their reproductive health, fertility and family planning. Access to safe, effective and affordable contraception is an important component of reproductive healthcare and bodily autonomy.</p>
+
+          </div>
+
+          <div class="health-info-grid">
+
+            <div class="health-info-box info-lavender">
+
+              <h3>Types of contraception</h3>
+
+              <p>A wide range of contraceptive methods is available, including hormonal contraception, non-hormonal contraception, barrier methods, fertility awareness-based methods and permanent contraception. Hormonal options include oral contraceptive pills, implants, injections, hormonal intrauterine devices (IUDs) and vaginal rings. Non-hormonal options include copper IUDs and barrier methods such as condoms.</p>
+
+            </div>
+
+            <div class="health-info-box info-green">
+
+              <h3>Effectiveness</h3>
+
+              <p>Contraceptive methods differ in their effectiveness, duration, potential side effects, reversibility and suitability for individual medical circumstances. Long-acting reversible contraception (LARC), including contraceptive implants and intrauterine devices, is among the most effective forms of reversible contraception because it does not rely on daily use.</p>
+
+            </div>
+
+            <div class="health-info-box info-pink">
+
+              <h3>Additional health benefits</h3>
+
+              <p>Certain hormonal contraceptives may also provide health benefits beyond pregnancy prevention, including management of heavy menstrual bleeding, painful periods, endometriosis-associated symptoms and some symptoms of polycystic ovary syndrome (PCOS).</p>
+
+            </div>
+
+            <div class="health-info-box">
+
+              <h3>Sexual health and accessibility</h3>
+
+              <p>Most contraceptive methods do not protect against sexually transmitted infections (STIs). Condoms can reduce the risk of both unintended pregnancy and many sexually transmitted infections. Barriers to contraception may include financial costs, geographical isolation, limited healthcare availability, misinformation, stigma and inadequate reproductive health education. These barriers can disproportionately affect individuals experiencing socioeconomic disadvantage and those living in rural or remote communities.</p>
+
+            </div>
+
+          </div>
+
+          <div class="health-info-box info-green">
+
+            <h3>Informed decision-making</h3>
+
+            <p>Contraceptive decisions should be voluntary, informed and free from coercion or discrimination. Healthcare professionals can provide evidence-based information about available options, potential benefits, risks and suitability based on an individual's medical history, preferences and reproductive goals.</p>
+
+          </div>
+
+          <div class="health-info-box info-lavender">
+
+            <h3>Contraception and Rights</h3>
+
+            <p>Access to contraception is an important component of reproductive rights, gender equality and public health. It enables individuals to exercise greater control over their reproductive futures, pursue educational and employment opportunities, and make informed decisions about whether and when to have children.</p>
+
+            <p>Equitable access to contraception requires more than the availability of contraceptive methods. It also requires affordability, comprehensive reproductive health education, accessible healthcare services, informed consent and freedom from reproductive coercion. Every individual should have the right to make informed decisions about contraception, including whether to use, change or discontinue a contraceptive method, without pressure, judgement or discrimination.</p>
+
+          </div>
+
+          <div class="references mt-2">
+
+            <h3>References &amp; Further Reading</h3>
+
+            <p>Explore the following evidence-based resources for further information about contraceptive methods, effectiveness, reproductive health and informed decision-making.</p>
+
+            <ul>
+
+              <li>
+                <a href="https://www.who.int/news-room/fact-sheets/detail/family-planning-contraception"
+                   target="_blank" rel="noopener noreferrer">
+                  World Health Organization — Family Planning and Contraception Methods
+                </a>
+              </li>
+
+              <li>
+                <a href="https://www.healthdirect.gov.au/healthy-living/contraception/contraception-options"
+                   target="_blank" rel="noopener noreferrer">
+                  Healthdirect Australia — Contraception Options
+                </a>
+              </li>
+
+              <li>
+                <a href="https://www.jeanhailes.org.au/health-topics/sex-and-sexual-health/contraception/"
+                   target="_blank" rel="noopener noreferrer">
+                  Jean Hailes for Women's Health — Contraception
+                </a>
+              </li>
+
+              <li>
+                <a href="https://www.who.int/health-topics/contraception"
+                   target="_blank" rel="noopener noreferrer">
+                  World Health Organization — Contraception
+                </a>
+              </li>
+
+              <li>
+                <a href="https://www.healthdirect.gov.au/healthy-living/contraception/hormonal-contraceptives-and-periods"
+                   target="_blank" rel="noopener noreferrer">
+                  Healthdirect Australia — Hormonal Contraceptives and Periods
+                </a>
+              </li>
+
+            </ul>
+          </div>
+
+          <a href="#health-topics" class="health-return">
+            ↑ Back to health topics
+          </a>
+
+        </section>
+
+        <!-- ========================================
+             ABORTION CARE
+        ========================================= -->
+
+        <section id="abortion-health" class="health-section health-purple">
+
+          <h2>Abortion care</h2>
+
+          <div class="health-info-box">
+
+            <h3>Understanding abortion care</h3>
+
+            <p>Abortion is a form of reproductive healthcare that involves the intentional termination of a pregnancy. Medical and surgical abortion options are available, with suitability depending on gestational age, individual medical circumstances and informed patient preferences.</p>
+
+          </div>
+
+          <div class="health-info-grid">
+
+            <div class="health-info-box info-peach">
+
+              <h3>Abortion in Australia</h3>
+
+              <p>In Australia, abortion is legal in all states and territories, although legislative requirements, gestational limits and access to services vary between jurisdictions.</p>
+
+            </div>
+
+            <div class="health-info-box info-green">
+
+              <h3>Access and bodily autonomy</h3>
+
+              <p>Access to safe, timely and affordable abortion care is an important component of reproductive health and bodily autonomy. Individuals should be supported in making informed reproductive decisions without coercion, discrimination or stigma.</p>
+
+            </div>
+
+          </div>
+
+          <div class="health-info-box info-pink">
+
+            <p>For more comprehensive information about abortion, including medical procedures, Australian legislation, common misconceptions, ethical considerations and the principles of bodily autonomy and informed consent, visit our <a href="abortion.html">Understanding Abortion</a> page.</p>
+
+          </div>
+
+          <a href="#health-topics" class="health-return">
+            ↑ Back to health topics
+          </a>
+
+        </section>
+
+        <!-- ========================================
+             MATERNAL HEALTH
+             Existing pregnancy information relocated
+        ========================================= -->
+
+        <section id="maternal" class="health-section health-pink">
+
+          <h2>Maternal Health</h2>
+
+          <div class="health-info-box">
+
+            <h3>Understanding maternal health</h3>
+
+            <p>Maternal health encompasses the physical, psychological and social wellbeing of individuals before, during and after pregnancy. Access to safe, timely, respectful and evidence-based maternity healthcare is essential to supporting maternal and infant wellbeing.</p>
+
+          </div>
+<div class="health-info-grid">
+
+            <div class="health-info-box info-peach">
+
+              <h3>Antenatal care</h3>
+
+              <p>Antenatal care refers to healthcare provided throughout pregnancy. It includes routine medical assessments, screening, monitoring fetal development, identifying potential complications and providing education about pregnancy, childbirth and parenthood.
+
+Regular antenatal care supports early identification and management of health concerns while enabling individuals to make informed decisions about their pregnancy.</p>
+            </div>
+
+		<div class="health-info-box info-green">
+
+              <h3>Pregnancy-related complications</h3>
+
+              <p>Although many pregnancies progress without significant complications, pregnancy can place additional demands on the body. Pregnancy-related complications may include:</p>
+		<ul>
+		<li>Gestational diabetes</li>
+		<li>Pre-eclampsia</li>
+		<li>Hyperemesis gravidarum (severe pregnancy-related nausea and vomiting)</li>
+		<li>Placental complications</li>
+		<li>Iron deficiency anaemia</li>
+		<li>Preterm labour</li>
+		<li>Pregnancy-related cardiovascular conditions</li>
+			</ul>
+<p>Early recognition, appropriate medical assessment and individualised management are important in reducing risks and supporting maternal and infant health.</p>
+            </div>
+
+            <div class="health-info-box info-pink">
+
+              <h3>Childbirth and informed consent</h3>
+		<p>The postnatal period involves significant physical, hormonal and emotional adjustments following childbirth. Healthcare during this period may address physical recovery, pelvic floor health, infant feeding, pain management, contraception and psychological wellbeing. Maternal healthcare should continue beyond childbirth, recognising that some pregnancy-related complications and health concerns can develop or persist after delivery.</p>
+		</div>
+		
+ <div class="health-info-box info-purple">
+
+              <h3>Postnatal health and recovery</h3>
+		<p>TIndividuals should be supported in making informed decisions about childbirth, including their preferences regarding pain management, birth environments and medical interventions. Respectful maternity care involves clear communication, informed consent, privacy, dignity and recognition of individual circumstances. Patients should be provided with accurate information about the potential benefits, risks and alternatives associated with proposed medical interventions.</p>
+		</div>
+
+          <div class="health-info-box info-lavender">
+
+            <h3>Perinatal mental health</h3>
+
+            <p>Pregnancy and the postpartum period can involve significant emotional and psychological changes. Some individuals may experience antenatal or postnatal depression, perinatal anxiety or birth-related trauma.</p>
+
+            <p>Access to compassionate psychological support, early assessment and appropriate treatment is essential. Mental health concerns should not be dismissed as an inevitable part of pregnancy or parenthood.</p>
+
+          </div>
+
+<div class="health-info-box info-peach">
+
+            <h3>Pregnancy, miscarriage & loss</h3>
+
+            <p>Pregnancy involves significant physical, hormonal and emotional changes. Access to appropriate antenatal, maternity and postnatal healthcare supports maternal and infant wellbeing. Miscarriage, stillbirth and other forms of pregnancy loss can have profound physical and psychological impacts. Individuals experiencing pregnancy loss deserve compassionate, respectful and individualised care, including access to bereavement support, counselling and specialist medical services.</p>
+
+          </div>
+<div class="health-info-box info-green">
+
+            <h3>Maternal healthcare inequalities</h3>
+
+            <p>Access to maternity healthcare can be influenced by geographical location, financial circumstances, cultural barriers, discrimination and the availability of specialist services.</p>
+
+            <p>In Australia, individuals living in rural and remote communities and Aboriginal and Torres Strait Islander peoples may experience additional barriers to accessing appropriate maternity healthcare. Improving accessibility, culturally safe healthcare, continuity of care and equitable access to maternity services is important in addressing these disparities.</p>
+
+          </div>
+
+<div class="health-info-box info-white">
+
+            <h3>Respectful maternity care</h3>
+
+            <p>Every individual deserves to feel heard, respected and supported throughout their maternity healthcare journey. Experiences of medical dismissal, inadequate communication, discrimination and a lack of informed consent can negatively affect trust in healthcare services.
+
+Maternal healthcare should prioritise both clinical safety and the rights, dignity, autonomy and wellbeing of the individual receiving care.</p>
+  </div>
+
+
+          <a href="#health-topics" class="health-return">
+            ↑ Back to health topics
+          </a>
+
+        </section>
+
+        <!-- ========================================
+             MENOPAUSE
+        ========================================= -->
+
+        <section id="menopause" class="health-section health-peach">
+
+          <h2>Menopause</h2>
+
+          <div class="health-info-box">
+
+            <h3>Understanding menopause</h3>
+
+            <p>Menopause is a natural biological transition that marks the end of an individual's reproductive years. It occurs when ovarian function declines and the ovaries produce lower levels of reproductive hormones, particularly oestrogen and progesterone. Natural menopause is generally confirmed after 12 consecutive months without a menstrual period, provided there is no other underlying cause. It typically occurs between the ages of 45 and 55.</p>
+
+            <p>Perimenopause refers to the transitional period leading up to menopause, during which hormonal fluctuations can cause changes in menstrual cycles and a range of physical and psychological symptoms. This transition can last several years, and experiences vary considerably between individuals.</p>
+
+          </div>
+
+          <div class="health-info-grid">
+
+            <div class="health-info-box info-pink">
+
+              <h3>Common symptoms</h3>
+
+              <p>Common symptoms may include hot flushes, night sweats, sleep disturbances, mood changes, difficulty concentrating, vaginal dryness, joint discomfort, fatigue and changes in urinary function. While some individuals experience minimal symptoms, others experience symptoms that significantly affect their daily activities, relationships, employment and overall quality of life.</p>
+
+            </div>
+
+            <div class="health-info-box info-green">
+
+              <h3>Long-term health</h3>
+
+              <p>Menopause can also have implications for long-term health. Declining oestrogen levels are associated with changes in bone density and cardiovascular health, highlighting the importance of preventative healthcare and ongoing medical assessment.</p>
+
+            </div>
+
+          </div>
+
+          <div class="health-info-box info-lavender">
+
+            <h3>Treatment and management</h3>
+
+            <p>Management options may include menopausal hormone therapy (MHT), non-hormonal medications, psychological support and lifestyle measures. The suitability of treatment depends on individual symptoms, medical history, personal risk factors and informed preferences. Menopausal hormone therapy may be effective in managing certain symptoms and preventing bone loss in suitable patients.</p>
+
+            <p>Although menopause is a natural stage of life, its symptoms should not be dismissed or normalised when they negatively affect an individual's wellbeing. Access to accurate information, appropriate healthcare and supportive environments can help individuals navigate this transition with dignity and confidence.</p>
+
+          </div>
+
+          <div class="health-info-box">
+
+            <h3>Understanding the Stages of Menopause</h3>
+
+            <div class="table-container">
+
+              <table class="health-table">
+
+                <thead>
+                  <tr>
+                    <th scope="col">Stage</th>
+                    <th scope="col">Description</th>
+                  </tr>
+                </thead>
+
+                <tbody>
+
+                  <tr>
+                    <td>Premenopause</td>
+                    <td>The reproductive years before the menopausal transition begins.</td>
+                  </tr>
+
+                  <tr>
+                    <td>Perimenopause</td>
+                    <td>The transitional period involving hormonal fluctuations and changes in menstrual cycles.</td>
+                  </tr>
+
+                  <tr>
+                    <td>Menopause</td>
+                    <td>The point confirmed after 12 consecutive months without menstruation, in the absence of another cause.</td>
+                  </tr>
+
+                  <tr>
+                    <td>Postmenopause</td>
+                    <td>The stage of life following menopause, during which some symptoms and long-term health implications may persist.</td>
+                  </tr>
+
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="health-info-box info-green">
+
+            <h3>Early and premature menopause</h3>
+
+            <p>Although natural menopause typically occurs between the ages of 45 and 55, some individuals experience menopause earlier in life.</p>
+
+            <p>Early menopause occurs between the ages of 40 and 44. Premature ovarian insufficiency (POI) involves reduced ovarian function before the age of 40. Unlike established menopause, ovarian activity in individuals with POI may occur intermittently. Early menopause and POI may occur spontaneously or be associated with genetic factors, autoimmune conditions, certain medical treatments or surgical procedures. They may have implications for fertility, bone health, cardiovascular health and psychological wellbeing.</p>
+
+            <p>Early diagnosis, specialist assessment and individualised management are important in supporting both immediate and long-term health.</p>
+
+          </div>
+
+          <div class="health-info-box info-pink">
+
+            <h3>When to seek medical advice</h3>
+
+            <p>Individuals should consider seeking medical assessment if they experience:</p>
+
+            <ul>
+
+              <li>Menopausal symptoms that interfere with everyday activities or quality of life.</li>
+
+              <li>Unusually heavy or prolonged menstrual bleeding.</li>
+
+              <li>Symptoms of menopause before the age of 45.</li>
+
+              <li>Any vaginal bleeding after menopause.</li>
+
+              <li>Persistent changes in mood or psychological wellbeing.</li>
+
+              <li>Concerns about bone health or other long-term health implications.</li>
+
+            </ul>
+
+          </div>
+
+          <div class="medical-note">
+
+            <p><strong>Important:</strong> Bleeding after menopause should always be medically investigated, even if it occurs only once.</p>
+
+          </div>
+
+          <div class="references mt-2">
+
+            <h3>References &amp; Further Reading</h3>
+
+            <p>Explore the following evidence-based resources for further information about menopause, perimenopause, hormonal changes, treatment options and long-term health.</p>
+
+            <ul>
+
+              <li>
+                <a href="https://www.who.int/news-room/fact-sheets/detail/menopause/"
+                   target="_blank" rel="noopener noreferrer">
+                  World Health Organization — Menopause
+                </a>
+              </li>
+
+              <li>
+                <a href="https://www.healthdirect.gov.au/conditions/female-health/guide-to-menopause"
+                   target="_blank" rel="noopener noreferrer">
+                  Healthdirect Australia — A Guide to Menopause
+                </a>
+              </li>
+
+              <li>
+                <a href="https://www.healthdirect.gov.au/conditions/female-health/perimenopause"
+                   target="_blank" rel="noopener noreferrer">
+                  Healthdirect Australia — Perimenopause
+                </a>
+              </li>
+
+              <li>
+                <a href="https://www.healthdirect.gov.au/medicines/menopausal-hormone-therapy-mht"
+                   target="_blank" rel="noopener noreferrer">
+                  Healthdirect Australia — Menopausal Hormone Therapy
+                </a>
+              </li>
+
+              <li>
+                <a href="https://www.healthdirect.gov.au/conditions/female-health/early-menopause"
+                   target="_blank" rel="noopener noreferrer">
+                  Healthdirect Australia — Premature and Early Menopause
+                </a>
+              </li>
+
+              <li>
+                <a href="https://www.menopause.org.au/images/docs/ps/ESHRE_INTERNATIONAL_GUIDELINE_ON_POI_2024.pdf"
+                   target="_blank" rel="noopener noreferrer">
+                  International Evidence-Based Guideline — Premature Ovarian Insufficiency (2024)
+                </a>
+              </li>
+
+            </ul>
+
+          </div>
+
+          <a href="#health-topics" class="health-return">
+            ↑ Back to health topics
+          </a>
+
+        </section>
+
+        <!-- ========================================
+             WOMEN'S MENTAL HEALTH
+        ========================================= -->
+
+        <section id="mental" class="health-section health-green">
+
+          <h2>Women’s mental health</h2>
+
+          <div class="health-info-box">
+
+            <h3>Understanding women's mental health</h3>
+
+            <p>Mental health is an essential component of women's overall health and wellbeing. Although mental health conditions can affect anyone, women may experience distinct biological, psychological and social factors that influence their mental health throughout different stages of life.</p>
+
+          </div>
+
+          <div class="health-info-grid">
+
+            <div class="health-info-box info-lavender">
+
+              <h3>Hormonal and reproductive factors</h3>
+
+              <p>Hormonal fluctuations associated with puberty, menstruation, pregnancy, the postpartum period, perimenopause and menopause can influence mood and emotional wellbeing. Conditions such as premenstrual dysphoric disorder (PMDD), antenatal and postnatal depression, and perinatal anxiety highlight the relationship between reproductive health and mental health. However, hormonal changes alone do not explain all mental health experiences.</p>
+
+            </div>
+
+            <div class="health-info-box info-peach">
+
+              <h3>Social and environmental factors</h3>
+
+              <p>Social and environmental factors can also significantly influence women's mental health. Experiences of gender-based violence, sexual assault, domestic and family violence, discrimination, financial insecurity, unequal caregiving responsibilities and barriers to healthcare may contribute to psychological distress.</p>
+
+            </div>
+
+          </div>
+
+          <div class="health-info-box info-pink">
+
+            <h3>Chronic health conditions</h3>
+
+            <p>Women living with chronic health conditions, including endometriosis and polycystic ovary syndrome (PCOS), may experience additional psychological challenges associated with persistent symptoms, diagnostic delays, fertility concerns and difficulties accessing appropriate healthcare.</p>
+
+          </div>
+
+          <div class="health-info-box">
+
+            <h3>Treatment and support</h3>
+
+            <p>Mental health conditions, including depression, anxiety and trauma-related disorders, are treatable. Management may involve psychological therapies, medication where clinically appropriate, social support and specialist mental health services. Treatment should be individualised, evidence-based and responsive to each person's circumstances.</p>
+
+            <p>Access to compassionate, affordable and trauma-informed mental healthcare is essential. Psychological distress should not be dismissed as an inevitable consequence of hormonal changes, reproductive experiences or societal expectations.</p>
+
+            <p>For information about Australian mental health services, specialist support and crisis assistance, visit our <a href="help.html">Get Help page</a></p>
+
+          </div>
+
+          <div class="health-info-box">
+
+            <h3>Women’s mental health</h3>
+
+            <div class="table-container">
+
+              <table class="health-table">
+
+                <thead>
+                  <tr>
+                    <th scope="col">Life Stage</th>
+                    <th scope="col">Description</th>
+                  </tr>
+                </thead>
+
+                <tbody>
+
+                  <tr>
+                    <td>Adolescence</td>
+                    <td>Puberty, social pressures, identity development and academic stress.</td>
+                  </tr>
+
+                  <tr>
+                    <td>Reproductive years</td>
+                    <td>Menstrual-related mood changes, chronic reproductive health conditions and fertility concerns.</td>
+                  </tr>
+
+                  <tr>
+                    <td>Pregnancy</td>
+                    <td>Antenatal depression, anxiety and adjustment to physical and emotional changes.</td>
+                  </tr>
+
+                  <tr>
+                    <td>Postpartum</td>
+                    <td>Postnatal depression, anxiety, birth-related trauma and adjustment to parenthood.</td>
+                  </tr>
+
+                  <tr>
+                    <td>Perimenopause and menopause</td>
+                    <td>Hormonal fluctuations, sleep disturbances, mood changes and life transitions.</td>
+                  </tr>
+
+                  <tr>
+                    <td>Later life</td>
+                    <td>Social isolation, bereavement, chronic illness and changes in independence.</td>
+                  </tr>
+
+                </tbody>
+              </table>
+
+            </div>
+
+            <p>These experiences are not inevitable, and individuals may experience mental health difficulties at any stage of life.</p>
+
+          </div>
+
+          <div class="health-info-box info-pink">
+
+            <h3>When to seek medical advice</h3>
+
+            <p>Individuals should consider seeking professional support if they experience</p>
+
+            <ul>
+
+              <li>Persistent feelings of sadness, anxiety or emotional distress.</li>
+
+              <li>Significant changes in sleep, appetite or energy levels.</li>
+
+              <li>Difficulty managing everyday responsibilities.</li>
+
+              <li>Severe or recurring mood changes associated with menstruation.</li>
+
+              <li>Persistent psychological distress during or after pregnancy.</li>
+
+              <li>Difficulty coping with experiences of trauma, violence or discrimination.</li>
+
+              <li>Withdrawal from relationships or activities they previously enjoyed.</li>
+
+            </ul>
+
+            <p>Individuals do not need to wait until their mental health significantly deteriorates before seeking professional support.</p>
+
+          </div>
+
+          <div class="references mt-2">
+
+            <h3>References &amp; Further Reading</h3>
+
+            <p>Explore the following evidence-based resources for further information about women's mental health, psychological wellbeing, reproductive life stages and available support services.</p>
+
+            <ul>
+
+              <li>
+                <a href="https://www.healthdirect.gov.au/conditions/mental-health-conditions/depression-in-women"
+                   target="_blank" rel="noopener noreferrer">
+                  Healthdirect Australia — Depression in Women
+                </a>
+              </li>
+
+              <li>
+                <a href="https://www.jeanhailes.org.au/uploads/National-Womens-Health-Strategy-2020-2030.pdf#page=35"
+                   target="_blank" rel="noopener noreferrer">
+                  National Women's Health Strategy 2020–2030 — Mental Health
+                </a>
+              </li>
+
+              <li>
+                <a href="https://www.panda.org.au/articles/what-is-perinatal-mental-ill-health"
+                   target="_blank" rel="noopener noreferrer">
+                  PANDA — Understanding Perinatal Mental Health
+                </a>
+              </li>
+
+              <li>
+                <a href="https://www.panda.org.au/articles/clinical-guidelines"
+                   target="_blank" rel="noopener noreferrer">
+                  Australian Clinical Practice Guidelines — Perinatal Mental Health
+                </a>
+              </li>
+
+              <li>
+                <a href="https://www.healthdirect.gov.au/symptoms/anxiety"
+                   target="_blank" rel="noopener noreferrer">
+                  Healthdirect Australia — Anxiety
+                </a>
+              </li>
+
+              <li>
+                <a href="https://www.healthdirect.gov.au/healthcare-and-services/mental-health/mental-health-helplines"
+                   target="_blank" rel="noopener noreferrer">
+                  Healthdirect Australia — Mental Health Helplines
+                </a>
+              </li>
+
+            </ul>
+
+          </div>
+
+          <a href="#health-topics" class="health-return">
+            ↑ Back to health topics
+          </a>
+
+        </section>
+
+        <!-- ========================================
+             OTHER IMPORTANT HEALTH TOPICS
+        ========================================= -->
+
+        <section id="other" class="health-section health-purple">
+
+          <h2>Other important topics</h2>
+
+          <div class="health-info-box">
+
+            <p>Women's health extends beyond menstrual and reproductive healthcare. Understanding the diverse health conditions and challenges that affect women throughout their lives is essential to improving health literacy, early diagnosis and equitable access to healthcare.</p>
+
+          </div>
+
+          <div class="cards-grid">
+
+            <!-- SEXUAL HEALTH -->
+
+            <article class="card">
+              <div class="card-body">
+
+                <h3>Sexual health</h3>
+
+                <p>Sexual health encompasses physical, emotional and social wellbeing. It includes sexually transmitted infection (STI) prevention, testing, informed consent, healthy relationships and reproductive decision-making. Some STIs may not cause noticeable symptoms, making appropriate testing important. Everyone deserves access to accurate sexual health education, confidential healthcare and services free from judgement, discrimination and stigma.</p>
+
+              </div>
+            </article>
+
+            <!-- BREAST AND CERVICAL HEALTH -->
+
+            <article class="card">
+              <div class="card-body">
+
+                <h3>Breast &amp; cervical health</h3>
+
+                <p>Breast and cervical health are important components of preventative healthcare. Australia's BreastScreen and National Cervical Screening programs support the early detection of cancer and precancerous changes. Human papillomavirus (HPV) vaccination also helps prevent cervical cancer. Individuals should be aware of unusual breast changes, persistent symptoms and screening recommendations relevant to their age, medical history and individual risk factors.</p>
+
+              </div>
+            </article>
+
+            <!-- GENDER DISPARITIES -->
+
+            <article class="card">
+              <div class="card-body">
+
+                <h3>Gender disparities in healthcare</h3>
+
+                <p>Women have historically been underrepresented in some areas of medical research, contributing to gaps in understanding how certain conditions present and respond to treatment. Gender bias, diagnostic delays, inadequate pain management and the dismissal of symptoms remain documented concerns. Inclusive medical research, improved healthcare education, patient-centred care and equitable access to specialist services are important in addressing these disparities.</p>
+
+              </div>
+            </article>
+
+            <!-- CARDIOVASCULAR HEALTH -->
+
+            <article class="card">
+              <div class="card-body">
+
+                <h3>Cardiovascular health</h3>
+
+                <p>Cardiovascular disease is a significant health concern for women. Risk factors include high blood pressure, diabetes, smoking, elevated cholesterol and family history. Certain pregnancy-related complications, including pre-eclampsia and gestational diabetes, are also associated with increased future cardiovascular risk. Heart attack symptoms can vary between individuals and may include chest discomfort, breathlessness, nausea and unusual fatigue. Preventative healthcare and timely medical assessment are essential.</p>
+
+              </div>
+            </article>
+
+            <!-- PELVIC FLOOR -->
+
+            <article class="card">
+              <div class="card-body">
+
+                <h3>Pelvic floor &amp; bladder health</h3>
+
+                <p>The pelvic floor consists of muscles and connective tissues that support the bladder, bowel and reproductive organs. Pelvic floor dysfunction, urinary incontinence and pelvic organ prolapse can occur at various stages of life, including during and after pregnancy and following menopause. These conditions can affect physical comfort, independence and quality of life. Specialist pelvic health physiotherapy and appropriate medical treatment can help manage symptoms.</p>
+
+              </div>
+            </article>
+
+            <!-- BONE HEALTH -->
+
+            <article class="card">
+              <div class="card-body">
+
+                <h3>Bone health &amp; osteoporosis</h3>
+
+                <p>Osteoporosis is a condition characterised by reduced bone strength and an increased risk of fractures. Women may experience accelerated bone loss following menopause due to declining oestrogen levels. Other risk factors include genetics, certain medical conditions, medications and nutritional deficiencies. Adequate calcium and vitamin D, appropriate physical activity, preventative healthcare and individualised medical assessment can support long-term bone health and reduce fracture risk.</p>
+
+              </div>
+            </article>
+
+            <!-- AUTOIMMUNE CONDITIONS -->
+
+            <article class="card">
+              <div class="card-body">
+
+                <h3>Autoimmune conditions</h3>
+
+                <p>Autoimmune conditions occur when the immune system mistakenly targets the body's own tissues. Many autoimmune diseases, including lupus, rheumatoid arthritis, Sjögren's disease and Hashimoto's thyroiditis, disproportionately affect women. Symptoms vary depending on the condition and may include fatigue, joint pain, inflammation and changes in organ function. Diagnosis can be complex, and ongoing specialist assessment, monitoring and individualised treatment may be required.</p>
+
+              </div>
+            </article>
+
+            <!-- FERTILITY -->
+
+            <article class="card">
+              <div class="card-body">
+
+                <h3>Fertility &amp; infertility</h3>
+
+                <p>Fertility is influenced by a range of biological, hormonal, genetic and medical factors. Conditions such as endometriosis, polycystic ovary syndrome and reproductive tract disorders may contribute to fertility difficulties. Infertility can affect individuals and couples of any gender and may have significant emotional, social and financial impacts. Fertility assessment, assisted reproductive technologies and psychological support may help individuals explore their reproductive options and make informed decisions.</p>
+
+              </div>
+            </article>
+
+            <!-- GYNAECOLOGICAL CANCERS -->
+
+            <article class="card">
+              <div class="card-body">
+
+                <h3>Gynaecological cancers</h3>
+
+                <p>Gynaecological cancers include ovarian, uterine, cervical, vulval and vaginal cancers. Symptoms vary depending on the type of cancer but may include unusual vaginal bleeding, persistent pelvic pain, abdominal bloating or changes in bladder and bowel habits. Not all gynaecological cancers have routine population screening programs. Awareness of persistent or unusual symptoms, appropriate preventative healthcare and timely medical assessment are important for early detection and treatment.</p>
+
+              </div>
+            </article>
+
+            <!-- ADENOMYOSIS AND FIBROIDS -->
+
+            <article class="card">
+              <div class="card-body">
+
+                <h3>Adenomyosis &amp; uterine fibroids</h3>
+
+                <p>Adenomyosis occurs when tissue similar to the uterine lining is present within the muscular wall of the uterus. Uterine fibroids are non-cancerous growths that develop within or around the uterus. Both conditions may contribute to heavy or prolonged menstrual bleeding, pelvic pain, pressure and fertility difficulties, although some individuals experience no symptoms. Management may include medication, hormonal treatments and surgical options, depending on individual circumstances.</p>
+
+              </div>
+            </article>
+
+            <!-- THYROID HEALTH -->
+
+            <article class="card">
+              <div class="card-body">
+
+                <h3>Thyroid health</h3>
+
+                <p>The thyroid gland produces hormones that regulate metabolism, energy levels, body temperature and numerous other physiological functions. Thyroid disorders, including hypothyroidism and hyperthyroidism, are more common in women. Symptoms may include fatigue, changes in heart rate, temperature sensitivity, menstrual irregularities and mood changes. Thyroid dysfunction may also affect fertility and pregnancy. Blood tests and appropriate medical assessment can support diagnosis and management.</p>
+
+              </div>
+            </article>
+
+            <!-- CHRONIC PAIN -->
+
+            <article class="card">
+              <div class="card-body">
+
+                <h3>Chronic pain &amp; fatigue</h3>
+
+                <p>Chronic pain and persistent fatigue can significantly affect physical functioning, emotional wellbeing, education, employment and quality of life. These symptoms may be associated with conditions such as fibromyalgia, endometriosis, autoimmune diseases and myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS). Persistent symptoms deserve appropriate investigation rather than dismissal. Compassionate, multidisciplinary and condition-specific healthcare can support symptom management and daily functioning.</p>
+
+              </div>
+            </article>
+
+            <!-- NUTRITION -->
+
+            <article class="card">
+              <div class="card-body">
+
+                <h3>Nutrition &amp; iron deficiency</h3>
+
+                <p>Nutritional needs change throughout adolescence, adulthood, pregnancy, breastfeeding and menopause. Menstrual blood loss and increased iron requirements during pregnancy can contribute to iron deficiency and iron deficiency anaemia. Symptoms may include fatigue, dizziness, headaches, breathlessness and difficulty concentrating. Access to adequate nutrition, appropriate medical testing and treatment of underlying causes is important for maintaining overall health and wellbeing.</p>
+
+              </div>
+            </article>
+
+            <!-- DIABETES -->
+
+            <article class="card">
+              <div class="card-body">
+
+                <h3>Diabetes &amp; metabolic health</h3>
+
+                <p>Metabolic health encompasses blood glucose regulation, insulin function, cholesterol and other physiological processes. Conditions such as type 1 diabetes, type 2 diabetes and gestational diabetes can affect women throughout different stages of life. Insulin resistance is also associated with polycystic ovary syndrome. Appropriate screening, ongoing medical monitoring, adequate nutrition and individualised treatment can help manage these conditions and reduce the risk of long-term complications.</p>
+
+              </div>
+            </article>
+
+          </div>
+
+          <div class="medical-note">
+
+            <p><strong>Remember:</strong> Persistent, unusual or disruptive symptoms deserve appropriate medical assessment. Women's health concerns should be taken seriously, investigated appropriately and managed through respectful, evidence-based healthcare. The information provided on this website is educational and does not replace individualised medical advice.</p>
+
+          </div>
+
+          <a href="#health-topics" class="health-return">
+            ↑ Back to health topics
+          </a>
+
+        </section>
+
+        <!-- ORIGINAL BOTTOM BUTTONS -->
+
+        <div class="health-bottom-actions">
+
+          <a href="learn.html" class="btn btn-primary">
+            Educational library
+          </a>
+
+          <a href="help.html" class="btn btn-secondary">
+            Find services
+          </a>
+
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================================
+       ORIGINAL WEBSITE FOOTER
+  ========================================= -->
+
+  <footer class="site-footer">
+
+    <div class="container">
+
+      <div class="footer-grid">
+
+        <div class="footer-col">
+
+          <h4>Her Right to Know</h4>
+
+          <p style="color:#D4C4D8;font-size:0.92rem;">
+            Educate. Advocate. Empower. Support.
+          </p>
+
+        </div>
+
+        <div class="footer-col">
+
+          <h4>Explore</h4>
+
+          <ul>
+            <li><a href="health.html">Women's Health</a></li>
+            <li><a href="abortion.html">Understanding Abortion</a></li>
+          </ul>
+
+        </div>
+
+        <div class="footer-col">
+
+          <h4>Support</h4>
+
+          <ul>
+            <li><a href="donate.html">Donate</a></li>
+            <li><a href="help.html">Get Help</a></li>
+          </ul>
+
+        </div>
+
+        <div class="footer-col">
+
+          <h4>About</h4>
+
+          <ul>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+
+        <p>© 2026 Her Right to Know. Educational platform — not a medical service.</p>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top">
+    ↑
+  </button>
+
+  <!-- ORIGINAL WEBSITE JAVASCRIPT -->
+
+  <script src="js/main.js"></script>
+
+  <!-- WOMEN'S HEALTH DROPDOWN -->
+
+  <script>
+
+    document.addEventListener("DOMContentLoaded", function () {
+
+      const button = document.getElementById(
+        "health-dropdown-button"
+      );
+
+      const dropdown = document.getElementById(
+        "health-dropdown"
+      );
+
+      if (!button || !dropdown) return;
+
+      function closeHealthMenu() {
+
+        dropdown.hidden = true;
+
+        dropdown.classList.remove(
+          "health-menu-open"
+        );
+
+        button.setAttribute(
+          "aria-expanded",
+          "false"
+        );
+
+      }
+
+      button.addEventListener("click", function (event) {
+
+        event.preventDefault();
+        event.stopImmediatePropagation();
+
+        const isOpen =
+          button.getAttribute("aria-expanded") === "true";
+
+        if (isOpen) {
+
+          closeHealthMenu();
+
+        } else {
+
+          dropdown.hidden = false;
+
+          dropdown.classList.add(
+            "health-menu-open"
+          );
+
+          button.setAttribute(
+            "aria-expanded",
+            "true"
+          );
+
+        }
+
+      }, true);
+
+      dropdown.querySelectorAll("a").forEach(function (link) {
+
+        link.addEventListener("click", closeHealthMenu);
+
+      });
+
+      document.addEventListener("click", function (event) {
+
+        if (
+          !button.contains(event.target) &&
+          !dropdown.contains(event.target)
+        ) {
+
+          closeHealthMenu();
+
+        }
+
+      });
+
+      document.addEventListener("keydown", function (event) {
+
+        if (
+          event.key === "Escape" &&
+          button.getAttribute("aria-expanded") === "true"
+        ) {
+
+          closeHealthMenu();
+          button.focus();
+
+        }
+
+      });
+
+    });
+
+  </script>
+
+</body>
+</html>
